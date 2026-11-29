@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-11-29 09:47:30",
+    "generated_at":  "2026-11-29 11:53:47",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -283,9 +283,9 @@
                                                                  "db_size_bytes":  1018437632
                                                              },
                                "Rohini Jayanthy Cheyyur":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-11-26",
-                                                               "db_size_bytes":  759480320
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-11-29",
+                                                               "db_size_bytes":  760991744
                                                            },
                                "Amman Cinemas":  {
                                                      "status":  "ok",
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1850114048
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-11-28",
-                                                                              "db_size_bytes":  522371072
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-11-29",
+                                                                              "db_size_bytes":  522829824
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2351,9 +2351,9 @@
                                                                 "db_size_bytes":  789565440
                                                             },
                                "Classic Crown Cinema Taliparamba":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-11-28",
-                                                                        "db_size_bytes":  2607773184
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-11-29",
+                                                                        "db_size_bytes":  2610842112
                                                                     },
                                "Liberty Cinema Thalasherry":  {
                                                                   "status":  "ok",
@@ -2751,9 +2751,9 @@
                                                                   "db_size_bytes":  4665008128
                                                               },
                                "Rajadhani Theatre Payyannur":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-28",
-                                                                   "db_size_bytes":  266387456
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-11-29",
+                                                                   "db_size_bytes":  268099584
                                                                },
                                "Usha AC Cinema Kollam":  {
                                                              "status":  "ok",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3001794560
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-11-28",
-                                                             "db_size_bytes":  2500182016
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-11-29",
+                                                             "db_size_bytes":  2505752576
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -3360,8 +3360,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Sri Balaji 2K Dolby Atmos-Viveknagar":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-11-28",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-11-29",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
@@ -3547,9 +3547,9 @@
                                                          "db_size_bytes":  null
                                                      },
                                "VS Mahal 4K Dolby Atmos 3D - Namavaram":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-11-27",
-                                                                              "db_size_bytes":  1446533632
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-11-29",
+                                                                              "db_size_bytes":  1447320064
                                                                           },
                                "Rajarathna Cinemax - Mandapeta":  {
                                                                       "status":  "ok",
@@ -3967,9 +3967,9 @@
                                                                              "db_size_bytes":  2188300288
                                                                          },
                                "Cine Prime Screen 1 2 - Guntur":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-11-28",
-                                                                      "db_size_bytes":  2714423296
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-11-29",
+                                                                      "db_size_bytes":  2708852736
                                                                   },
                                "Sri Srinivasa Theater - Amaravathi":  {
                                                                           "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-11-29 08:00:02"
+    "started_at":  "2026-11-29 10:00:02"
 }
