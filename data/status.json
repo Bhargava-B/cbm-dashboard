@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-11-29 21:50:38",
+    "generated_at":  "2026-11-29 23:50:55",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2721,9 +2721,9 @@
                                                                    "db_size_bytes":  4209737728
                                                                },
                                "Dhanya Remya Changanassery":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-11-28",
-                                                                  "db_size_bytes":  2131488768
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-11-29",
+                                                                  "db_size_bytes":  2134831104
                                                               },
                                "Mint Cinemas Sulthan Bathery":  {
                                                                     "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-11-29 20:00:02"
+    "started_at":  "2026-11-29 22:00:02"
 }
