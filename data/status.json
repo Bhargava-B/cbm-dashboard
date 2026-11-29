@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-11-29 15:53:02",
+    "generated_at":  "2026-11-29 17:52:08",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3857,8 +3857,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-11-27",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-11-29",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-11-28",
-                                                                    "db_size_bytes":  458280960
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-11-29",
+                                                                    "db_size_bytes":  463093760
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4182,8 +4182,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-11-29",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  280219648
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-11-29 14:00:02"
+    "started_at":  "2026-11-29 16:00:03"
 }
