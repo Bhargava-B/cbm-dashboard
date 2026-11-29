@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-11-29 11:53:47",
+    "generated_at":  "2026-11-29 13:51:38",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3160,8 +3160,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-11-28",
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-11-29",
                                                              "db_size_bytes":  null
                                                          },
                                "Swagath Poornima 4K Dolby Atmos - JC Road":  {
@@ -4102,8 +4102,8 @@
                                                                                           "db_size_bytes":  1588961280
                                                                                       },
                                "Vishnu Mahal Theater - Puttur":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-11-28",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-11-29",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Vijaya Mahal Theater AC DTS - Mandapeta":  {
@@ -4187,8 +4187,8 @@
                                                                    "db_size_bytes":  280219648
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-11-28",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-11-29",
                                                                         "db_size_bytes":  null
                                                                     },
                                "Capital Cinemas Vijayawada":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-11-29 10:00:02"
+    "started_at":  "2026-11-29 12:00:02"
 }
