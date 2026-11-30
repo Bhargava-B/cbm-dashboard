@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-11-30 11:55:23",
+    "generated_at":  "2026-11-30 13:49:52",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1649,8 +1649,8 @@
                                                            "db_size_bytes":  1597923328
                                                        },
                                "Laxmi AC Deluxe Theatre - Korutla":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-11-29",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-11-30",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Gokul 70MM - Erragadda":  {
@@ -3190,8 +3190,8 @@
                                                              "db_size_bytes":  null
                                                          },
                                "Savitha Cinesquare Malleshwaram":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-11-29",
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-11-30",
                                                                        "db_size_bytes":  null
                                                                    },
                                "Sri Renuka Prasanna Theatre - J P Nagar":  {
@@ -3657,9 +3657,9 @@
                                                                             "db_size_bytes":  null
                                                                         },
                                "Sri Venkateshwara Mahal AC Dolby Atmos 2K - Punganur":  {
-                                                                                            "status":  "missing",
-                                                                                            "last_backup":  "2026-11-29",
-                                                                                            "db_size_bytes":  391630848
+                                                                                            "status":  "ok",
+                                                                                            "last_backup":  "2026-11-30",
+                                                                                            "db_size_bytes":  392089600
                                                                                         },
                                "Sri Venkateswara Theatres Dolby 7.1 2K and 4K - Vizag":  {
                                                                                              "status":  "ok",
@@ -4102,8 +4102,8 @@
                                                                                           "db_size_bytes":  1585954816
                                                                                       },
                                "Vishnu Mahal Theater - Puttur":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-11-29",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-11-30",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Vijaya Mahal Theater AC DTS - Mandapeta":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-11-30 10:00:03"
+    "started_at":  "2026-11-30 12:00:02"
 }
