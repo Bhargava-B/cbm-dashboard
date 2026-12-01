@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-01 17:52:38",
+    "generated_at":  "2026-12-01 19:54:17",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3350,8 +3350,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-01",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -3857,8 +3857,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-11-30",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-01",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -3957,8 +3957,8 @@
                                                                                        "db_size_bytes":  1211588608
                                                                                    },
                                "Balaji Cine Villa - Poranki":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-30",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-01",
                                                                    "db_size_bytes":  null
                                                                },
                                "Sri Raja Rajeswari - Jangareddy Gudem":  {
@@ -4007,8 +4007,8 @@
                                                                          "db_size_bytes":  null
                                                                      },
                                "Desai Theater - Porumamilla":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-30",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-01",
                                                                    "db_size_bytes":  null
                                                                },
                                "Raja Picture Palace - Anakapalle":  {
@@ -4102,8 +4102,8 @@
                                                                                           "db_size_bytes":  1578684416
                                                                                       },
                                "Vishnu Mahal Theater - Puttur":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-11-30",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-01",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Vijaya Mahal Theater AC DTS - Mandapeta":  {
@@ -4117,8 +4117,8 @@
                                                                    "db_size_bytes":  2551631872
                                                                },
                                "Jamuna Complex - Podalakur":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-11-30",
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-01",
                                                                   "db_size_bytes":  null
                                                               },
                                "SLN Multiplex - Adda Road":  {
@@ -4407,9 +4407,9 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Sri Venkata Surya Picture Palace 2K - Kadiam":  {
-                                                                                    "status":  "missing",
-                                                                                    "last_backup":  "2026-11-30",
-                                                                                    "db_size_bytes":  1527472128
+                                                                                    "status":  "ok",
+                                                                                    "last_backup":  "2026-12-01",
+                                                                                    "db_size_bytes":  1520418816
                                                                                 },
                                "Sri Padmaja Theatre - Tadepalligudem":  {
                                                                             "status":  "missing",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-01 16:00:02"
+    "started_at":  "2026-12-01 18:00:02"
 }
