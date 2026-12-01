@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-01 11:53:29",
+    "generated_at":  "2026-12-01 13:54:50",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1387,9 +1387,9 @@
                                                                  "db_size_bytes":  null
                                                              },
                                   "Asian Sai Krishna - Metpally":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-11-30",
-                                                                       "db_size_bytes":  531021824
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-01",
+                                                                       "db_size_bytes":  524337152
                                                                    }
                               },
                     "TG":  {
@@ -2663,7 +2663,7 @@
                                "One2One Plus Film City Vadakara":  {
                                                                        "status":  "ok",
                                                                        "last_backup":  "2026-12-01",
-                                                                       "db_size_bytes":  1436295168
+                                                                       "db_size_bytes":  1379057664
                                                                    },
                                "Moviemax Circle Kasaragod":  {
                                                                  "status":  "ok",
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-11-30",
-                                                                    "db_size_bytes":  467132416
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-01",
+                                                                    "db_size_bytes":  456048640
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4057,9 +4057,9 @@
                                                                                            "db_size_bytes":  5930834432
                                                                                        },
                                "Sri Devi Mahal - Amadalavalasa":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-11-30",
-                                                                      "db_size_bytes":  421347328
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-01",
+                                                                      "db_size_bytes":  416342016
                                                                   },
                                "Srinivasa Theater AC 2K Dolby - Markapur":  {
                                                                                 "status":  "ok",
@@ -4187,8 +4187,8 @@
                                                                    "db_size_bytes":  277794816
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-11-30",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-01",
                                                                         "db_size_bytes":  null
                                                                     },
                                "Capital Cinemas Vijayawada":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-01 10:00:02"
+    "started_at":  "2026-12-01 12:00:02"
 }
