@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-01 09:41:43",
+    "generated_at":  "2026-12-01 11:53:29",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1840234496
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-11-30",
-                                                                              "db_size_bytes":  523026432
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-01",
+                                                                              "db_size_bytes":  523223040
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2016,9 +2016,9 @@
                                                                       "db_size_bytes":  718217216
                                                                   },
                                "Harisree Theatre Kazhakuttom":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-11-30",
-                                                                    "db_size_bytes":  1685019136
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-01",
+                                                                    "db_size_bytes":  1685740032
                                                                 },
                                "Mas Movies Irinjalakuda":  {
                                                                "status":  "missing",
@@ -2331,9 +2331,9 @@
                                                           "db_size_bytes":  2989154304
                                                       },
                                "Aashirvad Cineplexx Kozhikode":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-11-30",
-                                                                     "db_size_bytes":  2177933312
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-01",
+                                                                     "db_size_bytes":  2185732096
                                                                  },
                                "Sri Kalidas M Plex Kattakada":  {
                                                                     "status":  "ok",
@@ -2716,9 +2716,9 @@
                                                                "db_size_bytes":  400019456
                                                            },
                                "Mars Cinemas Changaramkulam":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-30",
-                                                                   "db_size_bytes":  4217012224
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-01",
+                                                                   "db_size_bytes":  4221075456
                                                                },
                                "Dhanya Remya Changanassery":  {
                                                                   "status":  "missing",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3010838528
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-11-30",
-                                                             "db_size_bytes":  2509029376
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-01",
+                                                             "db_size_bytes":  2506866688
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -3210,8 +3210,8 @@
                                                                                          "db_size_bytes":  null
                                                                                      },
                                "Aruna Theatre AC 4K 7.1 Dolby 3D - Srirampuram":  {
-                                                                                      "status":  "missing",
-                                                                                      "last_backup":  "2026-11-30",
+                                                                                      "status":  "ok",
+                                                                                      "last_backup":  "2026-12-01",
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Prabha Theatre - Mysuru":  {
@@ -4287,9 +4287,9 @@
                                                           "db_size_bytes":  null
                                                       },
                                "SKS Siva Max AC - Sompeta":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-11-29",
-                                                                 "db_size_bytes":  2446774272
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-01",
+                                                                 "db_size_bytes":  2434912256
                                                              },
                                "Srinivasa AC 4K Dolby Atmos - Puttur":  {
                                                                             "status":  "missing",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-01 08:00:02"
+    "started_at":  "2026-12-01 10:00:02"
 }
