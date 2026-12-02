@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-02 17:38:08",
+    "generated_at":  "2026-12-02 19:38:39",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -163,9 +163,9 @@
                                                               "db_size_bytes":  1073913856
                                                           },
                                "V Cinema Sholavandhan":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-01",
-                                                             "db_size_bytes":  1475801088
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-02",
+                                                             "db_size_bytes":  1476517888
                                                          },
                                "Vetrivel Theatre 2K":  {
                                                            "status":  "ok",
@@ -633,9 +633,9 @@
                                                                       "db_size_bytes":  931643392
                                                                   },
                                "Makkal Cinemas Aravakurichi":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-30",
-                                                                   "db_size_bytes":  1073991680
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-02",
+                                                                   "db_size_bytes":  1067438080
                                                                },
                                "LATHAA CINEMAS CHENGALPATTU":  {
                                                                    "status":  "missing",
@@ -2538,7 +2538,7 @@
                                "Apsara Theatre Changanassery":  {
                                                                     "status":  "ok",
                                                                     "last_backup":  "2026-12-02",
-                                                                    "db_size_bytes":  2528890880
+                                                                    "db_size_bytes":  1891868160
                                                                 },
                                "SR Cinema Varkkala":  {
                                                           "status":  "ok",
@@ -3350,8 +3350,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-02",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-02 16:00:02"
+    "started_at":  "2026-12-02 18:00:02"
 }
