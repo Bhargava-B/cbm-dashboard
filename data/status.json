@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-03 17:48:22",
+    "generated_at":  "2026-12-03 19:56:23",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1130,9 +1130,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Alishan Central - Kantabanji":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-02",
-                                                                    "db_size_bytes":  729272320
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-03",
+                                                                    "db_size_bytes":  736940032
                                                                 },
                                "Shiva Multiplex - Jharsuguda":  {
                                                                     "status":  "ok",
@@ -3350,8 +3350,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-03",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -3547,9 +3547,9 @@
                                                          "db_size_bytes":  null
                                                      },
                                "VS Mahal 4K Dolby Atmos 3D - Namavaram":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-02",
-                                                                              "db_size_bytes":  1449679360
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-03",
+                                                                              "db_size_bytes":  1449810432
                                                                           },
                                "Rajarathna Cinemax - Mandapeta":  {
                                                                       "status":  "ok",
@@ -4327,9 +4327,9 @@
                                                                      "db_size_bytes":  2178400256
                                                                  },
                                "AVR Saptagiri 2K - Chittivalasa":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-02",
-                                                                       "db_size_bytes":  1017036800
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-03",
+                                                                       "db_size_bytes":  1017954304
                                                                    },
                                "Ramesh Theatre AC 4K Dolby Atmos - Kadapa":  {
                                                                                  "status":  "missing",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-03 16:00:02"
+    "started_at":  "2026-12-03 18:00:02"
 }
