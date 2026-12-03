@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-03 11:51:17",
+    "generated_at":  "2026-12-03 13:56:34",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1058,9 +1058,9 @@
                                                                           "db_size_bytes":  2366920192
                                                                       },
                                "SR Anand Theatre Madhuranthagam":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-02",
-                                                                       "db_size_bytes":  1529270272
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-03",
+                                                                       "db_size_bytes":  1528025088
                                                                    },
                                "Rakki Cinemas Tiruvallur":  {
                                                                 "status":  "ok",
@@ -2892,10 +2892,10 @@
                                                              "last_backup":  "2026-12-03",
                                                              "db_size_bytes":  891940864
                                                          },
-                               "SK Cinema Matara":  {
-                                                        "status":  "missing",
-                                                        "last_backup":  "2026-11-30",
-                                                        "db_size_bytes":  579727360
+                               "SK CINEMA MATARA":  {
+                                                        "status":  "ok",
+                                                        "last_backup":  "2026-12-03",
+                                                        "db_size_bytes":  67162112
                                                     },
                                "Cinelma Theatre Badulla":  {
                                                                "status":  "ok",
@@ -3360,8 +3360,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Sri Balaji 2K Dolby Atmos-Viveknagar":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-12-02",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-03",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
@@ -3480,8 +3480,8 @@
                                                                                   "db_size_bytes":  null
                                                                               },
                                "Mahadeshwara Cinema 4K Dolby ATMOS AC Banashankari":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-11-28",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-03",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Ganga Theatre - Bellary":  {
@@ -3857,8 +3857,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-02",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-03",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-02",
-                                                                    "db_size_bytes":  457031680
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-03",
+                                                                    "db_size_bytes":  458604544
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4457,8 +4457,8 @@
                                                                                  "db_size_bytes":  null
                                                                              },
                                "Krishna Picture Palace - Giddalur":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-02",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-03",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Santhi Theater AC DTS - Nandikotkur":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-03 10:00:02"
+    "started_at":  "2026-12-03 12:00:02"
 }
