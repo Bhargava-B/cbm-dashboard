@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-03 15:57:49",
+    "generated_at":  "2026-12-03 17:48:22",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1881,9 +1881,9 @@
                                                               "db_size_bytes":  1231544320
                                                           },
                                "EVM Cinemas Kumily":  {
-                                                          "status":  "missing",
-                                                          "last_backup":  "2026-12-02",
-                                                          "db_size_bytes":  1021956096
+                                                          "status":  "ok",
+                                                          "last_backup":  "2026-12-03",
+                                                          "db_size_bytes":  1017888768
                                                       },
                                "Seethas Theatre Alappuzha":  {
                                                                  "status":  "ok",
@@ -1971,9 +1971,9 @@
                                                                      "db_size_bytes":  576962560
                                                                  },
                                "New Ragam Theatre Wadakkancherry":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-02",
-                                                                        "db_size_bytes":  1319358464
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-03",
+                                                                        "db_size_bytes":  1320534016
                                                                     },
                                "Sarita Cinema Kochi":  {
                                                            "status":  "ok",
@@ -4182,8 +4182,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-03",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  280350720
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-03 14:00:02"
+    "started_at":  "2026-12-03 16:00:02"
 }
