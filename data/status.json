@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-04 11:55:31",
+    "generated_at":  "2026-12-04 13:55:12",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -368,9 +368,9 @@
                                                                    "db_size_bytes":  1392099328
                                                                },
                                "BABU CINEMAS KANCHIPURAM":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-11-27",
-                                                                "db_size_bytes":  1599463424
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-04",
+                                                                "db_size_bytes":  1608847360
                                                             },
                                "Jeya Anand Theatre Rajapalayam":  {
                                                                       "status":  "ok",
@@ -2651,9 +2651,9 @@
                                                                   "db_size_bytes":  519527936
                                                               },
                                "Swaram Layam Cinema Kattakada":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-03",
-                                                                     "db_size_bytes":  2062221312
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-04",
+                                                                     "db_size_bytes":  2063335424
                                                                  },
                                "Ariesplex SL Cinemas Trivandrum":  {
                                                                        "status":  "ok",
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-03",
-                                                                    "db_size_bytes":  458604544
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-04",
+                                                                    "db_size_bytes":  463491072
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-04 10:00:03"
+    "started_at":  "2026-12-04 12:00:02"
 }
