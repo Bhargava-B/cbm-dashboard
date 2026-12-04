@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-04 21:52:09",
+    "generated_at":  "2026-12-04 23:51:09",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -4377,9 +4377,9 @@
                                                            "db_size_bytes":  null
                                                        },
                                "Sri Srinivasa Theater AC DTS - Nallajerla":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-03",
-                                                                                 "db_size_bytes":  670224384
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-04",
+                                                                                 "db_size_bytes":  671535104
                                                                              },
                                "Navarang Theatre - Vijayawada":  {
                                                                      "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-04 20:00:02"
+    "started_at":  "2026-12-04 22:00:02"
 }
