@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-04 15:54:59",
+    "generated_at":  "2026-12-04 17:48:30",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -4182,8 +4182,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-04",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  283496448
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4342,8 +4342,8 @@
                                                                         "db_size_bytes":  701943808
                                                                     },
                                "ABR Cinemas - Gudivada":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-12-03",
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-04",
                                                               "db_size_bytes":  null
                                                           },
                                "AVG Cinemas - Bhimavaram":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-04 14:00:02"
+    "started_at":  "2026-12-04 16:00:03"
 }
