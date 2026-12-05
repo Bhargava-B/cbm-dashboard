@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-05 11:50:30",
+    "generated_at":  "2026-12-05 13:46:12",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1394,9 +1394,9 @@
                               },
                     "TG":  {
                                "Radhika Theater":  {
-                                                       "status":  "missing",
-                                                       "last_backup":  "2026-12-04",
-                                                       "db_size_bytes":  1175175168
+                                                       "status":  "ok",
+                                                       "last_backup":  "2026-12-05",
+                                                       "db_size_bytes":  1189392384
                                                    },
                                "Sri Balaji Theater":  {
                                                           "status":  "missing",
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-04",
-                                                                    "db_size_bytes":  463491072
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-05",
+                                                                    "db_size_bytes":  468238336
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4107,9 +4107,9 @@
                                                                      "db_size_bytes":  null
                                                                  },
                                "Vijaya Mahal Theater AC DTS - Mandapeta":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-04",
-                                                                               "db_size_bytes":  496484352
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-05",
+                                                                               "db_size_bytes":  496680960
                                                                            },
                                "Maruthi Theatre - Palakollu":  {
                                                                    "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-05 10:00:03"
+    "started_at":  "2026-12-05 12:00:02"
 }
