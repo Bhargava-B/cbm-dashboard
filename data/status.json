@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-05 19:49:59",
+    "generated_at":  "2026-12-05 21:44:35",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2016,9 +2016,9 @@
                                                                       "db_size_bytes":  725315584
                                                                   },
                                "Harisree Theatre Kazhakuttom":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-04",
-                                                                    "db_size_bytes":  1692163584
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-05",
+                                                                    "db_size_bytes":  1635076608
                                                                 },
                                "Mas Movies Irinjalakuda":  {
                                                                "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-05 18:00:02"
+    "started_at":  "2026-12-05 20:00:02"
 }
