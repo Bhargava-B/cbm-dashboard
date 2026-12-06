@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-06 11:25:59",
+    "generated_at":  "2026-12-06 13:23:17",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3360,8 +3360,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Sri Balaji 2K Dolby Atmos-Viveknagar":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-12-05",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-06",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
@@ -3450,8 +3450,8 @@
                                                            "db_size_bytes":  null
                                                        },
                                "Swagath LXC (Ravi Theatre) Sarjapura":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-11-22",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-06",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Bharathi Theatre (Peenya) AC 4K Digital Cinema":  {
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-05",
-                                                                    "db_size_bytes":  468238336
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-06",
+                                                                    "db_size_bytes":  467812352
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4062,8 +4062,8 @@
                                                                       "db_size_bytes":  426541056
                                                                   },
                                "Srinivasa Theater AC 2K Dolby - Markapur":  {
-                                                                                "status":  "missing",
-                                                                                "last_backup":  "2026-12-05",
+                                                                                "status":  "ok",
+                                                                                "last_backup":  "2026-12-06",
                                                                                 "db_size_bytes":  null
                                                                             },
                                "G3 Srichandra Ramachandra Theaters - Kankipadu":  {
@@ -4337,9 +4337,9 @@
                                                                                  "db_size_bytes":  null
                                                                              },
                                "Surya Cinemax - Ramachandrapuram":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-05",
-                                                                        "db_size_bytes":  700895232
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-06",
+                                                                        "db_size_bytes":  699645952
                                                                     },
                                "ABR Cinemas - Gudivada":  {
                                                               "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-06 10:00:02"
+    "started_at":  "2026-12-06 12:00:02"
 }
