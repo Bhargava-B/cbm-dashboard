@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-06 15:17:17",
+    "generated_at":  "2026-12-06 17:16:59",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1851,8 +1851,8 @@
                                                                       "db_size_bytes":  3418083328
                                                                   },
                                "Chilanka Cinemas Thiruvalla":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-06",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-10",
                                                                    "db_size_bytes":  133681152
                                                                },
                                "UGM Cinemas 4K Ettumanoor":  {
@@ -2291,8 +2291,8 @@
                                                               "db_size_bytes":  5650239488
                                                           },
                                "Jos Theatre  Pala":  {
-                                                         "status":  "ok",
-                                                         "last_backup":  "2026-12-06",
+                                                         "status":  "missing",
+                                                         "last_backup":  "2026-11-06",
                                                          "db_size_bytes":  2321080320
                                                      },
                                "Paradise Cinema Cherthala":  {
@@ -2301,8 +2301,8 @@
                                                                  "db_size_bytes":  4040933376
                                                              },
                                "EVM Cinemas Fort Kochi":  {
-                                                              "status":  "ok",
-                                                              "last_backup":  "2026-12-06",
+                                                              "status":  "missing",
+                                                              "last_backup":  "2026-11-23",
                                                               "db_size_bytes":  184930304
                                                           },
                                "Surya Theatre Erattupetta":  {
@@ -2361,8 +2361,8 @@
                                                                   "db_size_bytes":  1226493952
                                                               },
                                "DreamVue Cinemas Kadambazhipuram":  {
-                                                                        "status":  "ok",
-                                                                        "last_backup":  "2026-12-06",
+                                                                        "status":  "missing",
+                                                                        "last_backup":  "2026-11-23",
                                                                         "db_size_bytes":  245194752
                                                                     },
                                "Goodwill cinemas Kallara":  {
@@ -2741,8 +2741,8 @@
                                                               "db_size_bytes":  2275784192
                                                           },
                                "Thai Lakshmi Cinema Punalur":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-06",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-10-29",
                                                                    "db_size_bytes":  1420619776
                                                                },
                                "Alakode Film City Alakkode":  {
@@ -2766,8 +2766,8 @@
                                                                      "db_size_bytes":  1218195456
                                                                  },
                                "Sumangali cinemas Payyannur":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-06",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-06",
                                                                    "db_size_bytes":  520097792
                                                                },
                                "Veechee Cinema Edacheri":  {
@@ -4182,8 +4182,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-06",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  292737024
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-06 14:00:02"
+    "started_at":  "2026-12-06 16:00:02"
 }
