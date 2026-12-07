@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-07 09:22:31",
+    "generated_at":  "2026-12-07 11:29:56",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1853980672
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-06",
-                                                                              "db_size_bytes":  524533760
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-07",
+                                                                              "db_size_bytes":  524730368
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2091,9 +2091,9 @@
                                                              "db_size_bytes":  1127911936
                                                          },
                                "GMax Utsav Kollam":  {
-                                                         "status":  "missing",
-                                                         "last_backup":  "2026-12-06",
-                                                         "db_size_bytes":  2406338560
+                                                         "status":  "ok",
+                                                         "last_backup":  "2026-12-07",
+                                                         "db_size_bytes":  2407186432
                                                      },
                                "Shenoys Kochi":  {
                                                      "status":  "ok",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3016998912
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-06",
-                                                             "db_size_bytes":  2530131968
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-07",
+                                                             "db_size_bytes":  2530066432
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -2898,9 +2898,9 @@
                                                         "db_size_bytes":  67162112
                                                     },
                                "Cinelma Theatre Badulla":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-05",
-                                                               "db_size_bytes":  242618368
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-07",
+                                                               "db_size_bytes":  243601408
                                                            },
                                "Ruoo Cinemas Katunayake":  {
                                                                "status":  "missing",
@@ -3215,8 +3215,8 @@
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Prabha Theatre - Mysuru":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-06",
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-07",
                                                                "db_size_bytes":  null
                                                            },
                                "Swagath ShankarNag (ONYX) LED Cinema - MG Road":  {
@@ -3390,8 +3390,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sharada Cinemas AC - S.P Road":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-06",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-07",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Mukunda 4K Dolby Atmos - M.S.Nagar":  {
@@ -4102,8 +4102,8 @@
                                                                                           "db_size_bytes":  1606709248
                                                                                       },
                                "Vishnu Mahal Theater - Puttur":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-06",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-07",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Vijaya Mahal Theater AC DTS - Mandapeta":  {
@@ -4227,9 +4227,9 @@
                                                                             "db_size_bytes":  474996736
                                                                         },
                                "Krishnaveni Theatre - Jaggampeta":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-06",
-                                                                        "db_size_bytes":  888786944
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-07",
+                                                                        "db_size_bytes":  890552320
                                                                     },
                                "Deepak Mahal: Vuyyuru":  {
                                                              "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-07 08:00:02"
+    "started_at":  "2026-12-07 10:00:03"
 }
