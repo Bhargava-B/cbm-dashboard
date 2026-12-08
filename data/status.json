@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-08 17:22:03",
+    "generated_at":  "2026-12-08 20:31:25",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -855,7 +855,7 @@
                                "Sri Rajan Cinemas Chetpet":  {
                                                                  "status":  "ok",
                                                                  "last_backup":  "2026-12-08",
-                                                                 "db_size_bytes":  523595776
+                                                                 "db_size_bytes":  520548352
                                                              },
                                "Kavitha Cinemas K G Chavadi":  {
                                                                    "status":  "missing",
@@ -3160,8 +3160,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
-                                                             "status":  "ok",
-                                                             "last_backup":  "2026-12-08",
+                                                             "status":  "missing",
+                                                             "last_backup":  "2026-12-07",
                                                              "db_size_bytes":  null
                                                          },
                                "Swagath Poornima 4K Dolby Atmos - JC Road":  {
@@ -3480,8 +3480,8 @@
                                                                                   "db_size_bytes":  null
                                                                               },
                                "Mahadeshwara Cinema 4K Dolby ATMOS AC Banashankari":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-12-03",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-08",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Ganga Theatre - Bellary":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-08 16:00:02"
+    "started_at":  "2026-12-08 18:00:03"
 }
