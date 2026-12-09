@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-09 17:21:14",
+    "generated_at":  "2026-12-09 19:24:33",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1469,8 +1469,8 @@
                                                            "db_size_bytes":  null
                                                        },
                                "Maheshwari Theater":  {
-                                                          "status":  "missing",
-                                                          "last_backup":  "2026-12-08",
+                                                          "status":  "ok",
+                                                          "last_backup":  "2026-12-09",
                                                           "db_size_bytes":  null
                                                       },
                                "SR CINEMAS MANTHANI":  {
@@ -2721,9 +2721,9 @@
                                                                    "db_size_bytes":  4215820288
                                                                },
                                "Dhanya Remya Changanassery":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-08",
-                                                                  "db_size_bytes":  2144145408
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-09",
+                                                                  "db_size_bytes":  2146238464
                                                               },
                                "Mint Cinemas Sulthan Bathery":  {
                                                                     "status":  "ok",
@@ -3160,8 +3160,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
-                                                             "status":  "ok",
-                                                             "last_backup":  "2026-12-09",
+                                                             "status":  "missing",
+                                                             "last_backup":  "2026-12-07",
                                                              "db_size_bytes":  null
                                                          },
                                "Swagath Poornima 4K Dolby Atmos - JC Road":  {
@@ -3350,8 +3350,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-09",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -3420,8 +3420,8 @@
                                                                    "db_size_bytes":  null
                                                                },
                                "Sri Vinayaka Cinemas DJ Halli":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-08",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-09",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Rajkamal Digital 2K Laser Projection - Mysore":  {
@@ -3607,8 +3607,8 @@
                                                            "db_size_bytes":  null
                                                        },
                                "SLV Theater - Koilkuntla":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-08",
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-09",
                                                                 "db_size_bytes":  null
                                                             },
                                "Sree Devi Picture Palace - Narasannapeta":  {
@@ -4022,8 +4022,8 @@
                                                                 "db_size_bytes":  1879236608
                                                             },
                                "Swathi Theater - Bhavanipuram":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-08",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-09",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Sivakrishna Cinemas AC 2K DTS - Kondapalli":  {
@@ -4122,9 +4122,9 @@
                                                                   "db_size_bytes":  null
                                                               },
                                "SLN Multiplex - Adda Road":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-08",
-                                                                 "db_size_bytes":  355061760
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-09",
+                                                                 "db_size_bytes":  356765696
                                                              },
                                "Jameel Theater - Buchireddypalem":  {
                                                                         "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-09 16:00:02"
+    "started_at":  "2026-12-09 18:00:02"
 }
