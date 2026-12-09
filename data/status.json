@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-09 13:30:23",
+    "generated_at":  "2026-12-09 15:22:44",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -33,8 +33,8 @@
                                                                        "db_size_bytes":  2459095040
                                                                    },
                                "Rakki Cinemas OMR":  {
-                                                         "status":  "ok",
-                                                         "last_backup":  "2026-12-09",
+                                                         "status":  "missing",
+                                                         "last_backup":  "2026-06-19",
                                                          "db_size_bytes":  2916703744
                                                      },
                                "Karthikeyan Cinemas Kanchipuram":  {
@@ -198,8 +198,8 @@
                                                        "db_size_bytes":  1244381184
                                                    },
                                "DEVI CINEMAS CHENNAI":  {
-                                                            "status":  "ok",
-                                                            "last_backup":  "2026-12-09",
+                                                            "status":  "missing",
+                                                            "last_backup":  "2026-12-07",
                                                             "db_size_bytes":  673382400
                                                         },
                                "Mariyappa Theatre Chidambaram":  {
@@ -208,8 +208,8 @@
                                                                      "db_size_bytes":  2386345984
                                                                  },
                                "Lena Theatre Kallakurichi":  {
-                                                                 "status":  "ok",
-                                                                 "last_backup":  "2026-12-09",
+                                                                 "status":  "missing",
+                                                                 "last_backup":  "2026-08-25",
                                                                  "db_size_bytes":  671346688
                                                              },
                                "Sri Ramchandra Cinema Pernambut":  {
@@ -433,8 +433,8 @@
                                                                     "db_size_bytes":  710340096
                                                                 },
                                "JAYAPRIYA CINEMAS":  {
-                                                         "status":  "ok",
-                                                         "last_backup":  "2026-12-09",
+                                                         "status":  "missing",
+                                                         "last_backup":  "2026-08-28",
                                                          "db_size_bytes":  392028160
                                                      },
                                "VR Cinemas Pattabiram":  {
@@ -468,8 +468,8 @@
                                                                  "db_size_bytes":  2488328192
                                                              },
                                "Rakki Meenakshi Avadi":  {
-                                                             "status":  "ok",
-                                                             "last_backup":  "2026-12-09",
+                                                             "status":  "missing",
+                                                             "last_backup":  "2026-07-22",
                                                              "db_size_bytes":  753930240
                                                          },
                                "Sri Durga Cinemas Thiruthani":  {
@@ -663,8 +663,8 @@
                                                                        "db_size_bytes":  3833319424
                                                                    },
                                "Jothi Theatre Viralimalai Trichy":  {
-                                                                        "status":  "ok",
-                                                                        "last_backup":  "2026-12-09",
+                                                                        "status":  "missing",
+                                                                        "last_backup":  "2026-09-28",
                                                                         "db_size_bytes":  722407424
                                                                     },
                                "Tamil Jaya Cinema Madurai":  {
@@ -918,8 +918,8 @@
                                                                 "db_size_bytes":  5257678336
                                                             },
                                "AVM Cinemas":  {
-                                                   "status":  "ok",
-                                                   "last_backup":  "2026-12-09",
+                                                   "status":  "missing",
+                                                   "last_backup":  "2026-12-08",
                                                    "db_size_bytes":  315736064
                                                },
                                "Sathya Cinemas 2K Dolby Atmos":  {
@@ -948,8 +948,8 @@
                                                                 "db_size_bytes":  3402309632
                                                             },
                                "Starline Cinemas Madurai":  {
-                                                                "status":  "ok",
-                                                                "last_backup":  "2026-12-09",
+                                                                "status":  "missing",
+                                                                "last_backup":  "2026-12-08",
                                                                 "db_size_bytes":  261198336
                                                             },
                                "Odiyan Mani Theatre":  {
@@ -1063,8 +1063,8 @@
                                                                        "db_size_bytes":  1533001728
                                                                    },
                                "Rakki Cinemas Tiruvallur":  {
-                                                                "status":  "ok",
-                                                                "last_backup":  "2026-12-09",
+                                                                "status":  "missing",
+                                                                "last_backup":  "2026-07-22",
                                                                 "db_size_bytes":  1124956672
                                                             },
                                "GK gayathiri Cinemas Maduranthakam":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-09 12:00:02"
+    "started_at":  "2026-12-09 14:00:02"
 }
