@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-09 09:24:35",
+    "generated_at":  "2026-12-09 11:36:32",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1848606720
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-08",
-                                                                              "db_size_bytes":  525258752
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-09",
+                                                                              "db_size_bytes":  525254656
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2016,9 +2016,9 @@
                                                                       "db_size_bytes":  726880256
                                                                   },
                                "Harisree Theatre Kazhakuttom":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-08",
-                                                                    "db_size_bytes":  1612995072
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-09",
+                                                                    "db_size_bytes":  1614567936
                                                                 },
                                "Mas Movies Irinjalakuda":  {
                                                                "status":  "ok",
@@ -2853,14 +2853,14 @@
                                                                 "db_size_bytes":  1788067840
                                                             },
                                "Regal Cinema Nuwara Eliya":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-08",
-                                                                 "db_size_bytes":  3023028224
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-09",
+                                                                 "db_size_bytes":  3027140608
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-08",
-                                                             "db_size_bytes":  2532884480
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-09",
+                                                             "db_size_bytes":  2536357888
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -2970,8 +2970,8 @@
                                                                                "db_size_bytes":  null
                                                                            },
                                "Nataraj Talkies - Sirsi":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-08",
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-09",
                                                                "db_size_bytes":  null
                                                            },
                                "Cinephile HSR Layout - PNR Felicity Mall Haralur Rd":  {
@@ -4057,9 +4057,9 @@
                                                                                            "db_size_bytes":  6110010880
                                                                                        },
                                "Sri Devi Mahal - Amadalavalasa":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-08",
-                                                                      "db_size_bytes":  420462592
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-09",
+                                                                      "db_size_bytes":  422178816
                                                                   },
                                "Srinivasa Theater AC 2K Dolby - Markapur":  {
                                                                                 "status":  "ok",
@@ -4452,8 +4452,8 @@
                                                                              "db_size_bytes":  null
                                                                          },
                                "Annapurna Theater AC DTS 2K - Mangalagiri":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-08",
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-09",
                                                                                  "db_size_bytes":  null
                                                                              },
                                "Krishna Picture Palace - Giddalur":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-09 08:00:02"
+    "started_at":  "2026-12-09 10:00:02"
 }
