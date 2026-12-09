@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-09 19:24:33",
+    "generated_at":  "2026-12-09 21:26:38",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -148,9 +148,9 @@
                                                           "db_size_bytes":  948603392
                                                       },
                                "Maruthu Modern Theatre Sholavandan":  {
-                                                                          "status":  "missing",
-                                                                          "last_backup":  "2026-12-08",
-                                                                          "db_size_bytes":  697323520
+                                                                          "status":  "ok",
+                                                                          "last_backup":  "2026-12-09",
+                                                                          "db_size_bytes":  697126912
                                                                       },
                                "Varanashi Multiplex Tirupur":  {
                                                                    "status":  "missing",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-09 18:00:02"
+    "started_at":  "2026-12-09 20:00:02"
 }
