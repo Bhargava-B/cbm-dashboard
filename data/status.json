@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-09 11:36:32",
+    "generated_at":  "2026-12-09 13:30:23",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1135,8 +1135,8 @@
                                                                     "db_size_bytes":  734384128
                                                                 },
                                "Shiva Multiplex - Jharsuguda":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-08",
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-09",
                                                                     "db_size_bytes":  null
                                                                 }
                            },
@@ -1514,8 +1514,8 @@
                                                                              "db_size_bytes":  null
                                                                          },
                                "Acchi Reddy Theater AC Dolby DTS - Haliya":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-08",
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-09",
                                                                                  "db_size_bytes":  null
                                                                              },
                                "cinemax - Medak":  {
@@ -3360,8 +3360,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Sri Balaji 2K Dolby Atmos-Viveknagar":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-12-08",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-09",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
@@ -3410,8 +3410,8 @@
                                                                         "db_size_bytes":  null
                                                                     },
                                "Rupam Theatre - Hubli":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-08",
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-09",
                                                              "db_size_bytes":  null
                                                          },
                                "Jai Bharath Theatre -Tumkur":  {
@@ -3480,8 +3480,8 @@
                                                                                   "db_size_bytes":  null
                                                                               },
                                "Mahadeshwara Cinema 4K Dolby ATMOS AC Banashankari":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-12-08",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-09",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Ganga Theatre - Bellary":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-09 10:00:02"
+    "started_at":  "2026-12-09 12:00:02"
 }
