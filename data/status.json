@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-10 11:46:58",
+    "generated_at":  "2026-12-10 14:01:56",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -533,8 +533,8 @@
                                                                "db_size_bytes":  2506608640
                                                            },
                                "Ganapathyram Cinema":  {
-                                                           "status":  "missing",
-                                                           "last_backup":  "2026-12-09",
+                                                           "status":  "ok",
+                                                           "last_backup":  "2026-12-10",
                                                            "db_size_bytes":  null
                                                        },
                                "Sri Bhagavathi 4K Atmos Poonamallee":  {
@@ -1624,9 +1624,9 @@
                                                                    "db_size_bytes":  429899776
                                                                },
                                "Sri Rama Multiplex - Sulthanabad":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-09",
-                                                                        "db_size_bytes":  790220800
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-10",
+                                                                        "db_size_bytes":  788774912
                                                                     },
                                "Seetarama Cinemas - Manuguru":  {
                                                                     "status":  "missing",
@@ -3480,8 +3480,8 @@
                                                                                   "db_size_bytes":  null
                                                                               },
                                "Mahadeshwara Cinema 4K Dolby ATMOS AC Banashankari":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-12-09",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-10",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Ganga Theatre - Bellary":  {
@@ -3647,8 +3647,8 @@
                                                                             "db_size_bytes":  2819514368
                                                                         },
                                "Sree Balaji Movie Land AC 2K - Punganur":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-09",
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-10",
                                                                                "db_size_bytes":  null
                                                                            },
                                "Ramanath Theater AC 4K DTS - Nandyal":  {
@@ -4522,9 +4522,9 @@
                                                                                          "db_size_bytes":  646963200
                                                                                      },
                                "Urvasi Cinemas Laser 15K AC Dolby - Vizag":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-09",
-                                                                                 "db_size_bytes":  838717440
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-10",
+                                                                                 "db_size_bytes":  843436032
                                                                              },
                                "Swarna Cinemax - Ibrahimpatnam":  {
                                                                       "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-10 10:00:03"
+    "started_at":  "2026-12-10 12:00:02"
 }
