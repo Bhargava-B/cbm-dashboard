@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-10 17:48:07",
+    "generated_at":  "2026-12-10 19:42:36",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1629,9 +1629,9 @@
                                                                         "db_size_bytes":  788774912
                                                                     },
                                "Seetarama Cinemas - Manuguru":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-09",
-                                                                    "db_size_bytes":  261476352
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-10",
+                                                                    "db_size_bytes":  258265088
                                                                 },
                                "Parameswara 70MM - Shadnagar":  {
                                                                     "status":  "ok",
@@ -3160,8 +3160,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
-                                                             "status":  "ok",
-                                                             "last_backup":  "2026-12-10",
+                                                             "status":  "missing",
+                                                             "last_backup":  "2026-12-07",
                                                              "db_size_bytes":  null
                                                          },
                                "Swagath Poornima 4K Dolby Atmos - JC Road":  {
@@ -3350,8 +3350,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-10",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-10 16:00:03"
+    "started_at":  "2026-12-10 18:00:02"
 }
