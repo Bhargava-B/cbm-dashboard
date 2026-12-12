@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-12 09:49:04",
+    "generated_at":  "2026-12-12 11:53:51",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -28,9 +28,9 @@
                                                                    "db_size_bytes":  1199697920
                                                                },
                                "Venkateswara Cinemas Kundrathur":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-11",
-                                                                       "db_size_bytes":  2452996096
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-12",
+                                                                       "db_size_bytes":  2456342528
                                                                    },
                                "Rakki Cinemas OMR":  {
                                                          "status":  "ok",
@@ -223,9 +223,9 @@
                                                              "db_size_bytes":  729284608
                                                          },
                                "Sri Balaji Theatre Acharapakkam":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-11",
-                                                                       "db_size_bytes":  711958528
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-12",
+                                                                       "db_size_bytes":  713863168
                                                                    },
                                "Sakthi Cinemas Tirupur":  {
                                                               "status":  "ok",
@@ -368,9 +368,9 @@
                                                                    "db_size_bytes":  1400422400
                                                                },
                                "BABU CINEMAS KANCHIPURAM":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-08",
-                                                                "db_size_bytes":  1632182272
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-12",
+                                                                "db_size_bytes":  1639071744
                                                             },
                                "Jeya Anand Theatre Rajapalayam":  {
                                                                       "status":  "ok",
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1847128064
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-11",
-                                                                              "db_size_bytes":  525647872
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-12",
+                                                                              "db_size_bytes":  526241792
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -855,7 +855,7 @@
                                "Sri Rajan Cinemas Chetpet":  {
                                                                  "status":  "ok",
                                                                  "last_backup":  "2026-12-12",
-                                                                 "db_size_bytes":  518901760
+                                                                 "db_size_bytes":  519557120
                                                              },
                                "Kavitha Cinemas K G Chavadi":  {
                                                                    "status":  "missing",
@@ -873,9 +873,9 @@
                                                                        "db_size_bytes":  5560659968
                                                                    },
                                "Sangeetha Cinemas Mangalam Tirupur":  {
-                                                                          "status":  "missing",
-                                                                          "last_backup":  "2026-12-11",
-                                                                          "db_size_bytes":  1062387712
+                                                                          "status":  "ok",
+                                                                          "last_backup":  "2026-12-12",
+                                                                          "db_size_bytes":  1064357888
                                                                       },
                                "SPR Cine Castle Salem":  {
                                                              "status":  "ok",
@@ -908,9 +908,9 @@
                                                                     "db_size_bytes":  2634792960
                                                                 },
                                "Sri Vigneshwara Theatre DOLBY ATMOS":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-11",
-                                                                           "db_size_bytes":  3387379712
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-12",
+                                                                           "db_size_bytes":  3386056704
                                                                        },
                                "Broadway Cinemas Tirupur":  {
                                                                 "status":  "ok",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3027615744
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-11",
-                                                             "db_size_bytes":  2546122752
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-12",
+                                                             "db_size_bytes":  2549661696
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -2970,8 +2970,8 @@
                                                                                "db_size_bytes":  null
                                                                            },
                                "Nataraj Talkies - Sirsi":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-11",
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-12",
                                                                "db_size_bytes":  null
                                                            },
                                "Cinephile HSR Layout - PNR Felicity Mall Haralur Rd":  {
@@ -4282,8 +4282,8 @@
                                                                       "db_size_bytes":  null
                                                                   },
                                "Bommarillu Cinemas":  {
-                                                          "status":  "missing",
-                                                          "last_backup":  "2026-12-11",
+                                                          "status":  "ok",
+                                                          "last_backup":  "2026-12-12",
                                                           "db_size_bytes":  null
                                                       },
                                "SKS Siva Max AC - Sompeta":  {
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-12 08:00:02"
+    "started_at":  "2026-12-12 10:00:03"
 }
