@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-12 11:53:51",
+    "generated_at":  "2026-12-12 13:47:27",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -603,9 +603,9 @@
                                                                      "db_size_bytes":  1289605120
                                                                  },
                                "National Theatre 4K Dolby Atmos Tambaram":  {
-                                                                                "status":  "missing",
-                                                                                "last_backup":  "2026-12-11",
-                                                                                "db_size_bytes":  1847128064
+                                                                                "status":  "ok",
+                                                                                "last_backup":  "2026-12-12",
+                                                                                "db_size_bytes":  1849434112
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
                                                                               "status":  "ok",
@@ -638,9 +638,9 @@
                                                                    "db_size_bytes":  1075908608
                                                                },
                                "LATHAA CINEMAS CHENGALPATTU":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-19",
-                                                                   "db_size_bytes":  1939501056
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-12",
+                                                                   "db_size_bytes":  1963204608
                                                                },
                                "Thangaregal Cinemas Madurai":  {
                                                                    "status":  "ok",
@@ -868,9 +868,9 @@
                                                                     "db_size_bytes":  1455669248
                                                                 },
                                "Shree Radha Movie Park Redhills":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-11",
-                                                                       "db_size_bytes":  5560659968
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-12",
+                                                                       "db_size_bytes":  5560205312
                                                                    },
                                "Sangeetha Cinemas Mangalam Tirupur":  {
                                                                           "status":  "ok",
@@ -1135,8 +1135,8 @@
                                                                     "db_size_bytes":  737071104
                                                                 },
                                "Shiva Multiplex - Jharsuguda":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-11",
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-12",
                                                                     "db_size_bytes":  null
                                                                 }
                            },
@@ -1514,8 +1514,8 @@
                                                                              "db_size_bytes":  null
                                                                          },
                                "Acchi Reddy Theater AC Dolby DTS - Haliya":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-11",
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-12",
                                                                                  "db_size_bytes":  null
                                                                              },
                                "cinemax - Medak":  {
@@ -3480,8 +3480,8 @@
                                                                                   "db_size_bytes":  null
                                                                               },
                                "Mahadeshwara Cinema 4K Dolby ATMOS AC Banashankari":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-12-11",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-12",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Ganga Theatre - Bellary":  {
@@ -3912,9 +3912,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-09",
-                                                                    "db_size_bytes":  465858560
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-12",
+                                                                    "db_size_bytes":  468598784
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -3972,8 +3972,8 @@
                                                                       "db_size_bytes":  2721959936
                                                                   },
                                "Sri Srinivasa Theater - Amaravathi":  {
-                                                                          "status":  "missing",
-                                                                          "last_backup":  "2026-12-11",
+                                                                          "status":  "ok",
+                                                                          "last_backup":  "2026-12-12",
                                                                           "db_size_bytes":  null
                                                                       },
                                "Balaji Iconia":  {
@@ -4057,9 +4057,9 @@
                                                                                            "db_size_bytes":  6188259840
                                                                                        },
                                "Sri Devi Mahal - Amadalavalasa":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-11",
-                                                                      "db_size_bytes":  424890368
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-12",
+                                                                      "db_size_bytes":  424939520
                                                                   },
                                "Srinivasa Theater AC 2K Dolby - Markapur":  {
                                                                                 "status":  "ok",
@@ -4633,5 +4633,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-12 10:00:03"
+    "started_at":  "2026-12-12 12:00:02"
 }
