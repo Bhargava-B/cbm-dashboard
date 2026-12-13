@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-13 11:49:21",
+    "generated_at":  "2026-12-13 13:54:29",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -368,9 +368,9 @@
                                                                    "db_size_bytes":  1401929728
                                                                },
                                "BABU CINEMAS KANCHIPURAM":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-12",
-                                                                "db_size_bytes":  1639071744
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-13",
+                                                                "db_size_bytes":  1651458048
                                                             },
                                "Jeya Anand Theatre Rajapalayam":  {
                                                                       "status":  "ok",
@@ -1115,8 +1115,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Keshari Theatre Barco 4K Dolby Atmos - Bhubaneshwar":  {
-                                                                                           "status":  "missing",
-                                                                                           "last_backup":  "2026-12-12",
+                                                                                           "status":  "ok",
+                                                                                           "last_backup":  "2026-12-13",
                                                                                            "db_size_bytes":  null
                                                                                        },
                                "KNOX Cinema - Keonjhar":  {
@@ -1594,9 +1594,9 @@
                                                                             "db_size_bytes":  3432697856
                                                                         },
                                "Sandhya 70MM 4K Dolby Atmos - RTC X Roads":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-12",
-                                                                                 "db_size_bytes":  5822533632
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-13",
+                                                                                 "db_size_bytes":  5877583872
                                                                              },
                                "Srinivasa Theater - Choutuppal":  {
                                                                       "status":  "missing",
@@ -3425,8 +3425,8 @@
                                                                    "db_size_bytes":  null
                                                                },
                                "Sri Vinayaka Cinemas DJ Halli":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-12",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-13",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Rajkamal Digital 2K Laser Projection - Mysore":  {
@@ -3485,8 +3485,8 @@
                                                                                   "db_size_bytes":  null
                                                                               },
                                "Mahadeshwara Cinema 4K Dolby ATMOS AC Banashankari":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-12-12",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-13",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Ganga Theatre - Bellary":  {
@@ -3862,8 +3862,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-12",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-13",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -3917,9 +3917,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-12",
-                                                                    "db_size_bytes":  468598784
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-13",
+                                                                    "db_size_bytes":  471351296
                                                                 },
                                "Sri Saroj Mayuri Theater - Ongole":  {
                                                                          "status":  "missing",
@@ -4017,9 +4017,9 @@
                                                                    "db_size_bytes":  null
                                                                },
                                "Raja Picture Palace - Anakapalle":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-12",
-                                                                        "db_size_bytes":  2465972224
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-13",
+                                                                        "db_size_bytes":  2475958272
                                                                     },
                                "Surya Cinemax - Kakinada":  {
                                                                 "status":  "ok",
@@ -4127,9 +4127,9 @@
                                                                   "db_size_bytes":  null
                                                               },
                                "SLN Multiplex - Adda Road":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-12",
-                                                                 "db_size_bytes":  361287680
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-13",
+                                                                 "db_size_bytes":  364302336
                                                              },
                                "Jameel Theater - Buchireddypalem":  {
                                                                         "status":  "ok",
@@ -4638,5 +4638,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-13 10:00:03"
+    "started_at":  "2026-12-13 12:00:02"
 }
