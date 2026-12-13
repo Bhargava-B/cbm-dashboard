@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-13 09:47:13",
+    "generated_at":  "2026-12-13 11:49:21",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1850273792
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-12",
-                                                                              "db_size_bytes":  526241792
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-13",
+                                                                              "db_size_bytes":  526630912
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2101,9 +2101,9 @@
                                                      "db_size_bytes":  6815387648
                                                  },
                                "Liberty Cinema Kannur":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-12",
-                                                             "db_size_bytes":  1163980800
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-13",
+                                                             "db_size_bytes":  1166405632
                                                          },
                                "Nice Movie House Thalayolaparambu":  {
                                                                          "status":  "ok",
@@ -2441,9 +2441,9 @@
                                                                       "db_size_bytes":  2744094720
                                                                   },
                                "Deepthi Cinemas Kanhangad":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-12",
-                                                                 "db_size_bytes":  2380558336
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-13",
+                                                                 "db_size_bytes":  2414178304
                                                              },
                                "EVM Latha Theatre Muvattupuzha":  {
                                                                       "status":  "ok",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3028860928
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-12",
-                                                             "db_size_bytes":  2549661696
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-13",
+                                                             "db_size_bytes":  2556870656
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -3219,11 +3219,11 @@
                                                                "last_backup":  "2026-12-13",
                                                                "db_size_bytes":  null
                                                            },
-                               "Swagath ShankarNag (ONYX) LED Cinema - MG Road":  {
-                                                                                      "status":  "ok",
-                                                                                      "last_backup":  "2026-12-13",
-                                                                                      "db_size_bytes":  null
-                                                                                  },
+                               "DRC Cinemas -Mysore":  {
+                                                           "status":  "missing",
+                                                           "last_backup":  null,
+                                                           "db_size_bytes":  null
+                                                       },
                                "Lido Theater -Mysore":  {
                                                             "status":  "ok",
                                                             "last_backup":  "2026-12-13",
@@ -3239,6 +3239,11 @@
                                                                              "last_backup":  "2026-12-13",
                                                                              "db_size_bytes":  null
                                                                          },
+                               "Swagath ShankarNag (ONYX) LED Cinema - MG Road":  {
+                                                                                      "status":  "ok",
+                                                                                      "last_backup":  "2026-12-13",
+                                                                                      "db_size_bytes":  null
+                                                                                  },
                                "Sri Radhakrishna Theatre - RT Nagar":  {
                                                                            "status":  "ok",
                                                                            "last_backup":  "2026-12-13",
@@ -3270,8 +3275,8 @@
                                                                                     "db_size_bytes":  null
                                                                                 },
                                "Siddalingeshwara 4K Dolby Atmos Cinema - J.P.Nagar":  {
-                                                                                          "status":  "missing",
-                                                                                          "last_backup":  "2026-12-12",
+                                                                                          "status":  "ok",
+                                                                                          "last_backup":  "2026-12-13",
                                                                                           "db_size_bytes":  null
                                                                                       },
                                "Sri Vajreshwari Theatre - Ullal":  {
@@ -4633,5 +4638,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-13 08:00:02"
+    "started_at":  "2026-12-13 10:00:03"
 }
