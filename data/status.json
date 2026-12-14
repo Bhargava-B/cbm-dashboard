@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-14 20:00:29",
+    "generated_at":  "2026-12-15 00:01:31",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -153,9 +153,9 @@
                                                           "db_size_bytes":  964795904
                                                       },
                                "Maruthu Modern Theatre Sholavandan":  {
-                                                                          "status":  "missing",
-                                                                          "last_backup":  "2026-12-13",
-                                                                          "db_size_bytes":  705073152
+                                                                          "status":  "ok",
+                                                                          "last_backup":  "2026-12-14",
+                                                                          "db_size_bytes":  699092992
                                                                       },
                                "Varanashi Multiplex Tirupur":  {
                                                                    "status":  "missing",
@@ -398,8 +398,8 @@
                                                        "db_size_bytes":  193466368
                                                    },
                                "PSS Multiplex Tirunelveli":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-11",
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-14",
                                                                  "db_size_bytes":  16561981952
                                                              },
                                "Samundi Theatre Rasipuram":  {
@@ -2843,7 +2843,7 @@
                                                          "db_size_bytes":  1469731328
                                                      },
                                "SAS Cinema Trincomale":  {
-                                                             "status":  "ok",
+                                                             "status":  "missing",
                                                              "last_backup":  "2026-12-14",
                                                              "db_size_bytes":  212385792
                                                          },
@@ -2853,7 +2853,7 @@
                                                                 "db_size_bytes":  1808908288
                                                             },
                                "Regal Cinema Nuwara Eliya":  {
-                                                                 "status":  "ok",
+                                                                 "status":  "missing",
                                                                  "last_backup":  "2026-12-14",
                                                                  "db_size_bytes":  3030433792
                                                              },
@@ -2868,7 +2868,7 @@
                                                                    "db_size_bytes":  224264192
                                                                },
                                "Regal Cinema Polonnaruwa":  {
-                                                                "status":  "ok",
+                                                                "status":  "missing",
                                                                 "last_backup":  "2026-12-14",
                                                                 "db_size_bytes":  569856512
                                                             },
@@ -2878,12 +2878,12 @@
                                                                  "db_size_bytes":  313311232
                                                              },
                                "Samanala Cinemas, Melsiripura":  {
-                                                                     "status":  "ok",
+                                                                     "status":  "missing",
                                                                      "last_backup":  "2026-12-14",
                                                                      "db_size_bytes":  1071259648
                                                                  },
                                "Regal Cinemas Dematagoda":  {
-                                                                "status":  "ok",
+                                                                "status":  "missing",
                                                                 "last_backup":  "2026-12-14",
                                                                 "db_size_bytes":  3258830848
                                                             },
@@ -2908,7 +2908,7 @@
                                                                "db_size_bytes":  733445632
                                                            },
                                "Tarzan Cinema Kegalle":  {
-                                                             "status":  "ok",
+                                                             "status":  "missing",
                                                              "last_backup":  "2026-12-14",
                                                              "db_size_bytes":  332349440
                                                          },
@@ -4658,5 +4658,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-14 18:00:03"
+    "started_at":  "2026-12-14 22:00:02"
 }
