@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-17 19:24:48",
+    "generated_at":  "2026-12-17 21:21:52",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -4212,8 +4212,8 @@
                                                                    "db_size_bytes":  318885888
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-15",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-17",
                                                                         "db_size_bytes":  null
                                                                     },
                                "Capital Cinemas Vijayawada":  {
@@ -4658,5 +4658,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-17 18:00:02"
+    "started_at":  "2026-12-17 20:00:02"
 }
