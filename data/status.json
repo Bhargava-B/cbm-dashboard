@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-19 20:07:13",
+    "generated_at":  "2026-12-19 23:45:54",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1851,8 +1851,8 @@
                                                                       "db_size_bytes":  3416178688
                                                                   },
                                "Chilanka Cinemas Thiruvalla":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-10",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-19",
                                                                    "db_size_bytes":  141672448
                                                                },
                                "UGM Cinemas 4K Ettumanoor":  {
@@ -2291,8 +2291,8 @@
                                                               "db_size_bytes":  5664804864
                                                           },
                                "Jos Theatre  Pala":  {
-                                                         "status":  "missing",
-                                                         "last_backup":  "2026-11-06",
+                                                         "status":  "ok",
+                                                         "last_backup":  "2026-12-19",
                                                          "db_size_bytes":  2322386944
                                                      },
                                "Paradise Cinema Cherthala":  {
@@ -2301,8 +2301,8 @@
                                                                  "db_size_bytes":  4080648192
                                                              },
                                "EVM Cinemas Fort Kochi":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-11-23",
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-19",
                                                               "db_size_bytes":  213381120
                                                           },
                                "Surya Theatre Erattupetta":  {
@@ -2361,8 +2361,8 @@
                                                                   "db_size_bytes":  1238450176
                                                               },
                                "DreamVue Cinemas Kadambazhipuram":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-11-23",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-19",
                                                                         "db_size_bytes":  308670464
                                                                     },
                                "Goodwill cinemas Kallara":  {
@@ -2466,8 +2466,8 @@
                                                              "db_size_bytes":  4469587968
                                                          },
                                "Dreamax E cinemas mayannur":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-08",
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-19",
                                                                   "db_size_bytes":  295944192
                                                               },
                                "Shadow Cinema Pazhayannur":  {
@@ -2481,8 +2481,8 @@
                                                                  "db_size_bytes":  6327746560
                                                              },
                                "SKM Cinemas Kalluvathukkal":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-08",
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-19",
                                                                   "db_size_bytes":  165138432
                                                               },
                                "Sree Padmanabha Trivandrum":  {
@@ -2741,8 +2741,8 @@
                                                               "db_size_bytes":  2272422400
                                                           },
                                "Thai Lakshmi Cinema Punalur":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-10-29",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-19",
                                                                    "db_size_bytes":  1432551424
                                                                },
                                "Alakode Film City Alakkode":  {
@@ -2766,8 +2766,8 @@
                                                                      "db_size_bytes":  1256787968
                                                                  },
                                "Sumangali cinemas Payyannur":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-06",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-19",
                                                                    "db_size_bytes":  531546112
                                                                },
                                "Veechee Cinema Edacheri":  {
@@ -4663,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-19 18:00:03"
+    "started_at":  "2026-12-19 22:00:03"
 }
