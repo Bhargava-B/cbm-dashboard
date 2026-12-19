@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-19 16:12:21",
+    "generated_at":  "2026-12-19 20:07:13",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -348,9 +348,9 @@
                                                                       "db_size_bytes":  691519488
                                                                   },
                                "Vetri Cinemas Maattuthavani Madurai":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-18",
-                                                                           "db_size_bytes":  25155522048
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-19",
+                                                                           "db_size_bytes":  25181791744
                                                                        },
                                "Meenakshi Theatre Thirumangalam":  {
                                                                        "status":  "ok",
@@ -3170,8 +3170,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
-                                                             "status":  "ok",
-                                                             "last_backup":  "2026-12-19",
+                                                             "status":  "missing",
+                                                             "last_backup":  "2026-12-07",
                                                              "db_size_bytes":  null
                                                          },
                                "Vainidhi Digital 4K Dolby 7.1 (AC) - Singapura":  {
@@ -3375,8 +3375,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-19",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -4102,9 +4102,9 @@
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Mayuri Theatre Nandigama":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-18",
-                                                                "db_size_bytes":  144363520
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-19",
+                                                                "db_size_bytes":  145346560
                                                             },
                                "Padmaja Picture Palace 2K AC DTS - Malikipuram":  {
                                                                                       "status":  "ok",
@@ -4212,8 +4212,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-19",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  326356992
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4663,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-19 14:00:03"
+    "started_at":  "2026-12-19 18:00:03"
 }
