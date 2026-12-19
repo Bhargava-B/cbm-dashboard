@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-20 01:54:40",
+    "generated_at":  "2026-12-20 03:55:47",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1419,9 +1419,9 @@
                                                                     "db_size_bytes":  3888898048
                                                                 },
                                "Rama Krishna 70mm - Abids":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-19",
-                                                                 "db_size_bytes":  null
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-20",
+                                                                 "db_size_bytes":  1657655296
                                                              },
                                "Mallikarjuna 70mm AC DTS - Kukatpally":  {
                                                                              "status":  "missing",
@@ -4663,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-20 00:00:03"
+    "started_at":  "2026-12-20 02:00:03"
 }
