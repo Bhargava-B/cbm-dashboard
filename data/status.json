@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-19 09:48:30",
+    "generated_at":  "2026-12-19 12:10:53",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -613,9 +613,9 @@
                                                                                 "db_size_bytes":  1865449472
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-18",
-                                                                              "db_size_bytes":  527417344
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-19",
+                                                                              "db_size_bytes":  527880192
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2016,9 +2016,9 @@
                                                                       "db_size_bytes":  747626496
                                                                   },
                                "Harisree Theatre Kazhakuttom":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-18",
-                                                                    "db_size_bytes":  1619353088
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-19",
+                                                                    "db_size_bytes":  1624070656
                                                                 },
                                "Mas Movies Irinjalakuda":  {
                                                                "status":  "ok",
@@ -2526,9 +2526,9 @@
                                                                        "db_size_bytes":  4909858816
                                                                    },
                                "Aishwarya Cinema Kattappana":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-12-18",
-                                                                   "db_size_bytes":  3215409152
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-19",
+                                                                   "db_size_bytes":  3226042368
                                                                },
                                "Santosh Sandra Vallakali Mavelikkara":  {
                                                                             "status":  "ok",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3044327424
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-18",
-                                                             "db_size_bytes":  2573975552
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-19",
+                                                             "db_size_bytes":  2581577728
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -2898,9 +2898,9 @@
                                                         "db_size_bytes":  94818304
                                                     },
                                "Cinelma Theatre Badulla":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-18",
-                                                               "db_size_bytes":  246616064
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-19",
+                                                               "db_size_bytes":  247468032
                                                            },
                                "Ruoo Cinemas Katunayake":  {
                                                                "status":  "ok",
@@ -3120,8 +3120,8 @@
                                                                            "db_size_bytes":  null
                                                                        },
                                "Ravi Digital 2K Dolby 7.1 HD Screen - Ejipura":  {
-                                                                                     "status":  "missing",
-                                                                                     "last_backup":  "2026-12-18",
+                                                                                     "status":  "ok",
+                                                                                     "last_backup":  "2026-12-19",
                                                                                      "db_size_bytes":  null
                                                                                  },
                                "Sapna Multiplex - Bidar":  {
@@ -3205,8 +3205,8 @@
                                                              "db_size_bytes":  null
                                                          },
                                "Savitha Cinesquare Malleshwaram":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-18",
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-19",
                                                                        "db_size_bytes":  null
                                                                    },
                                "Sri Renuka Prasanna Theatre - J P Nagar":  {
@@ -3540,8 +3540,8 @@
                                                                          "db_size_bytes":  null
                                                                      },
                                "Sandhya RGB Laser Atmos -Madivala":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-18",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-19",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Bala Picture House Hosapete":  {
@@ -4663,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-19 08:00:02"
+    "started_at":  "2026-12-19 10:00:03"
 }
