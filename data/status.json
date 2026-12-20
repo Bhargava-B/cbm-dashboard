@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-20 09:54:53",
+    "generated_at":  "2026-12-20 12:06:45",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -83,9 +83,9 @@
                                                              "db_size_bytes":  4496162816
                                                          },
                                "Ritzy Banu Cinemas Thirumangalam":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-19",
-                                                                        "db_size_bytes":  1549176832
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-20",
+                                                                        "db_size_bytes":  1555836928
                                                                     },
                                "Rathna Theatre Pondicherry":  {
                                                                   "status":  "ok",
@@ -588,9 +588,9 @@
                                                                             "db_size_bytes":  660197376
                                                                         },
                                "Priya Complex Dolby Atmos Madurai":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-19",
-                                                                         "db_size_bytes":  1339043840
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-20",
+                                                                         "db_size_bytes":  1398235136
                                                                      },
                                "Sangeetha Multiplex Somanur":  {
                                                                    "status":  "ok",
@@ -613,9 +613,9 @@
                                                                                 "db_size_bytes":  1870430208
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-19",
-                                                                              "db_size_bytes":  527880192
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-20",
+                                                                              "db_size_bytes":  528334848
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -683,9 +683,9 @@
                                                             "db_size_bytes":  497221632
                                                         },
                                "MSP Theatre Andipatti":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-19",
-                                                             "db_size_bytes":  820842496
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-20",
+                                                             "db_size_bytes":  821891072
                                                          },
                                "Ayya theatre":  {
                                                     "status":  "ok",
@@ -1786,9 +1786,9 @@
                                                                          "db_size_bytes":  3038167040
                                                                      },
                                "C Cinema Chengannur":  {
-                                                           "status":  "missing",
-                                                           "last_backup":  "2026-12-19",
-                                                           "db_size_bytes":  4107403264
+                                                           "status":  "ok",
+                                                           "last_backup":  "2026-12-20",
+                                                           "db_size_bytes":  4117585920
                                                        },
                                "Shanthi Cinemas Payyanur":  {
                                                                 "status":  "ok",
@@ -2526,9 +2526,9 @@
                                                                        "db_size_bytes":  4920012800
                                                                    },
                                "Aishwarya Cinema Kattappana":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-12-19",
-                                                                   "db_size_bytes":  3226042368
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-20",
+                                                                   "db_size_bytes":  3229556736
                                                                },
                                "Santosh Sandra Vallakali Mavelikkara":  {
                                                                             "status":  "ok",
@@ -2858,9 +2858,9 @@
                                                                  "db_size_bytes":  3046883328
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-19",
-                                                             "db_size_bytes":  2581577728
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-20",
+                                                             "db_size_bytes":  2587279360
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -3450,8 +3450,8 @@
                                                                    "db_size_bytes":  null
                                                                },
                                "Sri Vinayaka Cinemas DJ Halli":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-18",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-20",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Rajkamal Digital 2K Laser Projection - Mysore":  {
@@ -3540,8 +3540,8 @@
                                                                          "db_size_bytes":  null
                                                                      },
                                "Sandhya RGB Laser Atmos -Madivala":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-19",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-20",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Bala Picture House Hosapete":  {
@@ -4663,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-20 08:00:03"
+    "started_at":  "2026-12-20 10:00:03"
 }
