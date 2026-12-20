@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-20 12:06:45",
+    "generated_at":  "2026-12-20 15:27:51",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -35,7 +35,7 @@
                                "Rakki Cinemas OMR":  {
                                                          "status":  "ok",
                                                          "last_backup":  "2026-12-20",
-                                                         "db_size_bytes":  3089064448
+                                                         "db_size_bytes":  3091294720
                                                      },
                                "Karthikeyan Cinemas Kanchipuram":  {
                                                                        "status":  "ok",
@@ -192,20 +192,20 @@
                                                             "last_backup":  "2026-12-20",
                                                             "db_size_bytes":  7886151680
                                                         },
-                               "DEVI CINEMAS MOUNT ROAD":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-10-26",
-                                                               "db_size_bytes":  431820800
-                                                           },
+                               "Ramesh Theatre Ramanathapuram":  {
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-20",
+                                                                     "db_size_bytes":  1808535552
+                                                                 },
                                "Cauvery Theatre":  {
                                                        "status":  "missing",
                                                        "last_backup":  "2026-11-27",
                                                        "db_size_bytes":  1244381184
                                                    },
                                "DEVI CINEMAS CHENNAI":  {
-                                                            "status":  "ok",
-                                                            "last_backup":  "2026-12-20",
-                                                            "db_size_bytes":  786690048
+                                                            "status":  "missing",
+                                                            "last_backup":  "2026-12-07",
+                                                            "db_size_bytes":  792719360
                                                         },
                                "Mariyappa Theatre Chidambaram":  {
                                                                      "status":  "ok",
@@ -213,8 +213,8 @@
                                                                      "db_size_bytes":  2398601216
                                                                  },
                                "Lena Theatre Kallakurichi":  {
-                                                                 "status":  "ok",
-                                                                 "last_backup":  "2026-12-20",
+                                                                 "status":  "missing",
+                                                                 "last_backup":  "2026-08-25",
                                                                  "db_size_bytes":  683036672
                                                              },
                                "Bala theatre Alangayam Vaniyambadi":  {
@@ -373,9 +373,9 @@
                                                                    "db_size_bytes":  1413074944
                                                                },
                                "BABU CINEMAS KANCHIPURAM":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-19",
-                                                                "db_size_bytes":  1673146368
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-20",
+                                                                "db_size_bytes":  1684885504
                                                             },
                                "Jeya Anand Theatre Rajapalayam":  {
                                                                       "status":  "ok",
@@ -403,9 +403,9 @@
                                                                  "db_size_bytes":  16561981952
                                                              },
                                "Samundi Theatre Rasipuram":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-19",
-                                                                 "db_size_bytes":  8937197568
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-20",
+                                                                 "db_size_bytes":  8962035712
                                                              },
                                "Rajeswari Cinema Arni":  {
                                                              "status":  "ok",
@@ -440,7 +440,7 @@
                                "JAYAPRIYA CINEMAS":  {
                                                          "status":  "ok",
                                                          "last_backup":  "2026-12-20",
-                                                         "db_size_bytes":  398602240
+                                                         "db_size_bytes":  398999552
                                                      },
                                "VR Cinemas Pattabiram":  {
                                                              "status":  "ok",
@@ -475,7 +475,7 @@
                                "Rakki Meenakshi Avadi":  {
                                                              "status":  "ok",
                                                              "last_backup":  "2026-12-20",
-                                                             "db_size_bytes":  785805312
+                                                             "db_size_bytes":  786526208
                                                          },
                                "Sri Durga Cinemas Thiruthani":  {
                                                                     "status":  "ok",
@@ -562,11 +562,6 @@
                                                                          "last_backup":  "2026-12-20",
                                                                          "db_size_bytes":  5082456064
                                                                      },
-                               "Ramesh Theatre Ramanathapuram":  {
-                                                                     "status":  "ok",
-                                                                     "last_backup":  "2026-12-20",
-                                                                     "db_size_bytes":  1808535552
-                                                                 },
                                "Annamalai Cinemas Madurai":  {
                                                                  "status":  "ok",
                                                                  "last_backup":  "2026-12-20",
@@ -925,7 +920,7 @@
                                "AVM Cinemas":  {
                                                    "status":  "ok",
                                                    "last_backup":  "2026-12-20",
-                                                   "db_size_bytes":  321110016
+                                                   "db_size_bytes":  321699840
                                                },
                                "Sathya Cinemas 2K Dolby Atmos":  {
                                                                      "status":  "ok",
@@ -953,8 +948,8 @@
                                                                 "db_size_bytes":  3437633536
                                                             },
                                "Starline Cinemas Madurai":  {
-                                                                "status":  "ok",
-                                                                "last_backup":  "2026-12-20",
+                                                                "status":  "missing",
+                                                                "last_backup":  "2026-12-08",
                                                                 "db_size_bytes":  311529984
                                                             },
                                "Odiyan Mani Theatre":  {
@@ -1065,7 +1060,7 @@
                                "Rakki Cinemas Tiruvallur":  {
                                                                 "status":  "ok",
                                                                 "last_backup":  "2026-12-20",
-                                                                "db_size_bytes":  1173331456
+                                                                "db_size_bytes":  1174707712
                                                             },
                                "GK gayathiri Cinemas Maduranthakam":  {
                                                                           "status":  "ok",
@@ -1078,9 +1073,9 @@
                                                           "db_size_bytes":  489713664
                                                       },
                                "Sree Lakshmibala Moviepark Padi":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-19",
-                                                                       "db_size_bytes":  405073920
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-20",
+                                                                       "db_size_bytes":  408743936
                                                                    },
                                "Ramdass Cinemas Sunguvarchatram":  {
                                                                        "status":  "missing",
@@ -1434,8 +1429,8 @@
                                                                  "db_size_bytes":  null
                                                              },
                                "Ramakrishna Glitterati - Abids":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-19",
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-20",
                                                                       "db_size_bytes":  null
                                                                   },
                                "Santhi Theatre - Madhira":  {
@@ -1811,9 +1806,9 @@
                                                              "db_size_bytes":  3918917632
                                                          },
                                "Manu DMAX Cinemas PUTHENVELIKKARA":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-09-22",
-                                                                         "db_size_bytes":  468963328
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-20",
+                                                                         "db_size_bytes":  465354752
                                                                      },
                                "Sagara Theatre Kattappana":  {
                                                                  "status":  "ok",
@@ -2181,9 +2176,9 @@
                                                                         "db_size_bytes":  2334838784
                                                                     },
                                "Anand Theatre kottayam":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-12-19",
-                                                              "db_size_bytes":  913297408
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-20",
+                                                              "db_size_bytes":  917364736
                                                           },
                                "Dhanya Remya Kottayam":  {
                                                              "status":  "ok",
@@ -2591,9 +2586,9 @@
                                                                       "db_size_bytes":  3059412992
                                                                   },
                                "Ashoka Theatre Vadanapally":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-19",
-                                                                  "db_size_bytes":  664723456
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-20",
+                                                                  "db_size_bytes":  665178112
                                                               },
                                "Sreedevi S Cinemas Kodaly":  {
                                                                  "status":  "ok",
@@ -2791,9 +2786,9 @@
                                                            "db_size_bytes":  2503308800
                                                        },
                                "B Cinemas Vylathoor":  {
-                                                           "status":  "missing",
-                                                           "last_backup":  "2026-12-19",
-                                                           "db_size_bytes":  1396109312
+                                                           "status":  "ok",
+                                                           "last_backup":  "2026-12-20",
+                                                           "db_size_bytes":  1406074880
                                                        },
                                "Devi Cinemas Perumpuzha":  {
                                                                "status":  "ok",
@@ -3385,8 +3380,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Sri Balaji 2K Dolby Atmos-Viveknagar":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-12-19",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-20",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
@@ -4663,5 +4658,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-20 10:00:03"
+    "started_at":  "2026-12-20 14:00:03"
 }
