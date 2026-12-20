@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-20 15:27:51",
+    "generated_at":  "2026-12-20 17:20:43",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -213,9 +213,9 @@
                                                                      "db_size_bytes":  2398601216
                                                                  },
                                "Lena Theatre Kallakurichi":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-08-25",
-                                                                 "db_size_bytes":  683036672
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-20",
+                                                                 "db_size_bytes":  683429888
                                                              },
                                "Bala theatre Alangayam Vaniyambadi":  {
                                                                           "status":  "ok",
@@ -908,9 +908,9 @@
                                                                     "db_size_bytes":  2643836928
                                                                 },
                                "Sri Vigneshwara Theatre DOLBY ATMOS":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-19",
-                                                                           "db_size_bytes":  3401457664
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-20",
+                                                                           "db_size_bytes":  3403292672
                                                                        },
                                "Broadway Cinemas Tirupur":  {
                                                                 "status":  "ok",
@@ -2738,7 +2738,7 @@
                                "Thai Lakshmi Cinema Punalur":  {
                                                                    "status":  "ok",
                                                                    "last_backup":  "2026-12-20",
-                                                                   "db_size_bytes":  1434316800
+                                                                   "db_size_bytes":  1437462528
                                                                },
                                "Alakode Film City Alakkode":  {
                                                                   "status":  "ok",
@@ -3882,8 +3882,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-19",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-20",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -4207,8 +4207,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-20",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  337760256
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4658,5 +4658,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-20 14:00:03"
+    "started_at":  "2026-12-20 16:00:03"
 }
