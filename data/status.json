@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-20 21:21:52",
+    "generated_at":  "2026-12-20 23:20:02",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -348,9 +348,9 @@
                                                                       "db_size_bytes":  691519488
                                                                   },
                                "Vetri Cinemas Maattuthavani Madurai":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-19",
-                                                                           "db_size_bytes":  25181791744
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-20",
+                                                                           "db_size_bytes":  25261419008
                                                                        },
                                "Meenakshi Theatre Thirumangalam":  {
                                                                        "status":  "ok",
@@ -4663,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-20 20:00:03"
+    "started_at":  "2026-12-20 22:00:03"
 }
