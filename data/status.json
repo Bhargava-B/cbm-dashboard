@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-20 19:21:45",
+    "generated_at":  "2026-12-20 21:21:52",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2942,6 +2942,11 @@
                                                                  "last_backup":  "2026-12-20",
                                                                  "db_size_bytes":  3927687168
                                                              },
+                               "Imperial 3D Cinema Kurunegala":  {
+                                                                     "status":  "missing",
+                                                                     "last_backup":  null,
+                                                                     "db_size_bytes":  null
+                                                                 },
                                "Prasanna 3D Light Cinema Kochchikade":  {
                                                                             "status":  "ok",
                                                                             "last_backup":  "2026-12-20",
@@ -4658,5 +4663,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-20 18:00:03"
+    "started_at":  "2026-12-20 20:00:03"
 }
