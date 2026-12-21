@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-21 19:28:07",
+    "generated_at":  "2026-12-21 21:30:13",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -168,9 +168,9 @@
                                                               "db_size_bytes":  1086496768
                                                           },
                                "V Cinema Sholavandhan":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-20",
-                                                             "db_size_bytes":  1481302016
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-21",
+                                                             "db_size_bytes":  1485824000
                                                          },
                                "Vetrivel Theatre 2K":  {
                                                            "status":  "ok",
@@ -2596,9 +2596,9 @@
                                                                       "db_size_bytes":  3062165504
                                                                   },
                                "Ashoka Theatre Vadanapally":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-20",
-                                                                  "db_size_bytes":  665178112
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-21",
+                                                                  "db_size_bytes":  665108480
                                                               },
                                "Sreedevi S Cinemas Kodaly":  {
                                                                  "status":  "ok",
@@ -2746,9 +2746,9 @@
                                                               "db_size_bytes":  2283305472
                                                           },
                                "Thai Lakshmi Cinema Punalur":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-10-29",
-                                                                   "db_size_bytes":  1435881472
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-21",
+                                                                   "db_size_bytes":  1438633984
                                                                },
                                "Alakode Film City Alakkode":  {
                                                                   "status":  "ok",
@@ -4698,5 +4698,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-21 18:00:03"
+    "started_at":  "2026-12-21 20:00:03"
 }
