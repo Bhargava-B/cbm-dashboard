@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-21 21:30:13",
+    "generated_at":  "2026-12-21 23:26:41",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2521,9 +2521,9 @@
                                                                   "db_size_bytes":  2129539072
                                                               },
                                "Penta Cinemas Pulpally":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-12-20",
-                                                              "db_size_bytes":  2148012032
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-21",
+                                                              "db_size_bytes":  2148077568
                                                           },
                                "E Max Cinemas RGB Laser Calicut":  {
                                                                        "status":  "ok",
@@ -4698,5 +4698,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-21 20:00:03"
+    "started_at":  "2026-12-21 22:00:03"
 }
