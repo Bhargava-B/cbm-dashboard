@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-21 11:39:46",
+    "generated_at":  "2026-12-21 13:30:45",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -403,9 +403,9 @@
                                                                  "db_size_bytes":  16561981952
                                                              },
                                "Samundi Theatre Rasipuram":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-20",
-                                                                 "db_size_bytes":  8962035712
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-21",
+                                                                 "db_size_bytes":  8995000320
                                                              },
                                "Rajeswari Cinema Arni":  {
                                                              "status":  "ok",
@@ -908,9 +908,9 @@
                                                                     "db_size_bytes":  2645999616
                                                                 },
                                "Sri Vigneshwara Theatre DOLBY ATMOS":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-20",
-                                                                           "db_size_bytes":  3403292672
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-21",
+                                                                           "db_size_bytes":  3406438400
                                                                        },
                                "Broadway Cinemas Tirupur":  {
                                                                 "status":  "ok",
@@ -1073,9 +1073,9 @@
                                                           "db_size_bytes":  490565632
                                                       },
                                "Sree Lakshmibala Moviepark Padi":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-20",
-                                                                       "db_size_bytes":  408743936
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-21",
+                                                                       "db_size_bytes":  412151808
                                                                    },
                                "Ramdass Cinemas Sunguvarchatram":  {
                                                                        "status":  "missing",
@@ -2713,7 +2713,7 @@
                                "Mars Cinemas Changaramkulam":  {
                                                                    "status":  "ok",
                                                                    "last_backup":  "2026-12-21",
-                                                                   "db_size_bytes":  null
+                                                                   "db_size_bytes":  4277092352
                                                                },
                                "Dhanya Remya Changanassery":  {
                                                                   "status":  "ok",
@@ -3185,8 +3185,8 @@
                                                              "db_size_bytes":  null
                                                          },
                                "Vainidhi Digital 4K Dolby 7.1 (AC) - Singapura":  {
-                                                                                      "status":  "missing",
-                                                                                      "last_backup":  "2026-12-20",
+                                                                                      "status":  "ok",
+                                                                                      "last_backup":  "2026-12-21",
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Swagath Poornima 4K Dolby Atmos - JC Road":  {
@@ -3450,8 +3450,8 @@
                                                                         "db_size_bytes":  null
                                                                     },
                                "Rupam Theatre - Hubli":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-20",
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-21",
                                                              "db_size_bytes":  null
                                                          },
                                "Jai Bharath Theatre -Tumkur":  {
@@ -3460,8 +3460,8 @@
                                                                    "db_size_bytes":  null
                                                                },
                                "Sri Vinayaka Cinemas DJ Halli":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-12-20",
+                                                                     "status":  "ok",
+                                                                     "last_backup":  "2026-12-21",
                                                                      "db_size_bytes":  null
                                                                  },
                                "Rajkamal Digital 2K Laser Projection - Mysore":  {
@@ -3582,8 +3582,8 @@
                                                                                  "db_size_bytes":  null
                                                                              },
                                "Abhiram - Nandyal":  {
-                                                         "status":  "missing",
-                                                         "last_backup":  "2026-12-20",
+                                                         "status":  "ok",
+                                                         "last_backup":  "2026-12-21",
                                                          "db_size_bytes":  null
                                                      },
                                "VS Mahal 4K Dolby Atmos 3D - Namavaram":  {
@@ -4673,5 +4673,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-21 10:00:03"
+    "started_at":  "2026-12-21 12:00:02"
 }
