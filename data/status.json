@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-21 17:24:36",
+    "generated_at":  "2026-12-21 19:28:07",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1469,9 +1469,9 @@
                                                           "db_size_bytes":  null
                                                       },
                                "SR CINEMAS MANTHANI":  {
-                                                           "status":  "missing",
-                                                           "last_backup":  "2026-12-19",
-                                                           "db_size_bytes":  null
+                                                           "status":  "ok",
+                                                           "last_backup":  "2026-12-21",
+                                                           "db_size_bytes":  775213056
                                                        },
                                "Bhramaramba 70MM AC Dts - Kukatpally":  {
                                                                             "status":  "ok",
@@ -1528,6 +1528,11 @@
                                                                  "last_backup":  "2026-12-21",
                                                                  "db_size_bytes":  null
                                                              },
+                               "Uday Bhaskar: Bhadrachalam":  {
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-21",
+                                                                  "db_size_bytes":  330354688
+                                                              },
                                "GPR Multiplex - Nizampet Hyderabad":  {
                                                                           "status":  "ok",
                                                                           "last_backup":  "2026-12-21",
@@ -1549,6 +1554,11 @@
                                                                    "db_size_bytes":  2547372032
                                                                },
                                "Prashant Cinema - Secunderabad":  {
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-21",
+                                                                      "db_size_bytes":  null
+                                                                  },
+                               "Sudharsan Theater - RTC X Road":  {
                                                                       "status":  "ok",
                                                                       "last_backup":  "2026-12-21",
                                                                       "db_size_bytes":  null
@@ -1624,9 +1634,9 @@
                                                                         "db_size_bytes":  824037376
                                                                     },
                                "Seetarama Cinemas - Manuguru":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-20",
-                                                                    "db_size_bytes":  271503360
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-21",
+                                                                    "db_size_bytes":  268619776
                                                                 },
                                "Parameswara 70MM - Shadnagar":  {
                                                                     "status":  "ok",
@@ -1663,11 +1673,11 @@
                                                                                     "last_backup":  "2026-12-21",
                                                                                     "db_size_bytes":  1667158016
                                                                                 },
-                               "Sudharsan Theater - RTC X Road":  {
-                                                                      "status":  "ok",
-                                                                      "last_backup":  "2026-12-21",
-                                                                      "db_size_bytes":  null
-                                                                  }
+                               "MahaLaxmi - Kothapet":  {
+                                                            "status":  "ok",
+                                                            "last_backup":  "2026-12-21",
+                                                            "db_size_bytes":  641826816
+                                                        }
                            },
                     "KL":  {
                                "Sreelakshmi Cinema Amballur":  {
@@ -3180,8 +3190,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
-                                                             "status":  "ok",
-                                                             "last_backup":  "2026-12-21",
+                                                             "status":  "missing",
+                                                             "last_backup":  "2026-12-07",
                                                              "db_size_bytes":  null
                                                          },
                                "Vainidhi Digital 4K Dolby 7.1 (AC) - Singapura":  {
@@ -3385,8 +3395,8 @@
                                                                               "db_size_bytes":  null
                                                                           },
                                "Rajkamal Theatre - Doddaballapura":  {
-                                                                         "status":  "ok",
-                                                                         "last_backup":  "2026-12-21",
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-08-14",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Venkateshwara Theatre Konappana Agrahara (E.City":  {
@@ -3707,9 +3717,9 @@
                                                                                              "db_size_bytes":  4153991168
                                                                                          },
                                "Sri Sai Rajeswari Complex Cine Hub":  {
-                                                                          "status":  "missing",
-                                                                          "last_backup":  "2026-10-04",
-                                                                          "db_size_bytes":  804110336
+                                                                          "status":  "ok",
+                                                                          "last_backup":  "2026-12-21",
+                                                                          "db_size_bytes":  108646400
                                                                       },
                                "Sri Sivajyothi 2K Cinema 7.1 Dolby - Rajahmundry":  {
                                                                                         "status":  "ok",
@@ -3726,11 +3736,11 @@
                                                            "last_backup":  "2026-10-05",
                                                            "db_size_bytes":  null
                                                        },
-                               "Sri Srinivasa Theater - Dhone":  {
-                                                                     "status":  "missing",
-                                                                     "last_backup":  "2026-10-29",
-                                                                     "db_size_bytes":  null
-                                                                 },
+                               "Sri Saroj Mayuri Theater - Ongole":  {
+                                                                         "status":  "missing",
+                                                                         "last_backup":  "2026-09-24",
+                                                                         "db_size_bytes":  null
+                                                                     },
                                "Sri Ratna Theatre Complex - Chintalapudi":  {
                                                                                 "status":  "ok",
                                                                                 "last_backup":  "2026-12-21",
@@ -3832,8 +3842,8 @@
                                                                        "db_size_bytes":  null
                                                                    },
                                "SJ Shanthi Theatre - Puttur":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-12-20",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-21",
                                                                    "db_size_bytes":  null
                                                                },
                                "Sri Melody HDR Dolby Atmos - Vizag":  {
@@ -3897,8 +3907,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-20",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-21",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -3911,6 +3921,11 @@
                                                                    "last_backup":  "2026-12-19",
                                                                    "db_size_bytes":  1535361024
                                                                },
+                               "Sowbhagya Theatre: Jangareddy Gudem":  {
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-21",
+                                                                           "db_size_bytes":  133484544
+                                                                       },
                                "Royal Talkies AC Dolby Atmos 3D 4K - Rayavaram":  {
                                                                                       "status":  "ok",
                                                                                       "last_backup":  "2026-12-21",
@@ -3952,15 +3967,15 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-20",
-                                                                    "db_size_bytes":  472825856
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-21",
+                                                                    "db_size_bytes":  480837632
                                                                 },
-                               "Sri Saroj Mayuri Theater - Ongole":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-09-24",
-                                                                         "db_size_bytes":  null
-                                                                     },
+                               "Jamuna Complex - Podalakur":  {
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-21",
+                                                                  "db_size_bytes":  null
+                                                              },
                                "Aditya Theatre AC DTS - Vizianagaram":  {
                                                                             "status":  "missing",
                                                                             "last_backup":  "2026-11-21",
@@ -4006,6 +4021,11 @@
                                                                              "last_backup":  "2026-12-21",
                                                                              "db_size_bytes":  2222907392
                                                                          },
+                               "Sri Srinivasa Theater - Dhone":  {
+                                                                     "status":  "missing",
+                                                                     "last_backup":  "2026-10-29",
+                                                                     "db_size_bytes":  null
+                                                                 },
                                "Cine Prime Screen 1 2 - Guntur":  {
                                                                       "status":  "ok",
                                                                       "last_backup":  "2026-12-21",
@@ -4156,11 +4176,11 @@
                                                                    "last_backup":  "2026-12-21",
                                                                    "db_size_bytes":  2601312256
                                                                },
-                               "Jamuna Complex - Podalakur":  {
-                                                                  "status":  "ok",
-                                                                  "last_backup":  "2026-12-21",
-                                                                  "db_size_bytes":  null
-                                                              },
+                               "Mini Venkateswara Theater: Bethamcherla":  {
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-21",
+                                                                               "db_size_bytes":  106352640
+                                                                           },
                                "SLN Multiplex - Adda Road":  {
                                                                  "status":  "ok",
                                                                  "last_backup":  "2026-12-21",
@@ -4222,8 +4242,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-11-23",
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-21",
                                                                    "db_size_bytes":  331927552
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4457,8 +4477,8 @@
                                                                             "db_size_bytes":  null
                                                                         },
                                "Sri Basaveswara Theater - Repalle":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-20",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-21",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Ananya Cinemas - Kovvur":  {
@@ -4466,6 +4486,11 @@
                                                                "last_backup":  "2026-12-21",
                                                                "db_size_bytes":  1756676096
                                                            },
+                               "Lakshmi Theater - Hindupuram":  {
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-21",
+                                                                    "db_size_bytes":  198692864
+                                                                },
                                "Ravi \u0026 Sunil Theatre AC 4K Dolby 7.1 - Madanapalle":  {
                                                                                                "status":  "ok",
                                                                                                "last_backup":  "2026-12-21",
@@ -4673,5 +4698,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-21 16:00:03"
+    "started_at":  "2026-12-21 18:00:03"
 }
