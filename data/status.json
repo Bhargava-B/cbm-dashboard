@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-21 15:24:09",
+    "generated_at":  "2026-12-21 17:24:36",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -330,7 +330,7 @@
                                "Rohini Swasthik Tindivanam":  {
                                                                   "status":  "ok",
                                                                   "last_backup":  "2026-12-21",
-                                                                  "db_size_bytes":  1024659456
+                                                                  "db_size_bytes":  1027477504
                                                               },
                                "GK Cinemas 2K Dolby Atmos Porur":  {
                                                                        "status":  "ok",
@@ -2736,8 +2736,8 @@
                                                               "db_size_bytes":  2283305472
                                                           },
                                "Thai Lakshmi Cinema Punalur":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-21",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-10-29",
                                                                    "db_size_bytes":  1435881472
                                                                },
                                "Alakode Film City Alakkode":  {
@@ -4222,8 +4222,8 @@
                                                                                    "db_size_bytes":  null
                                                                                },
                                "Sangameswara Cinemas Tenali":  {
-                                                                   "status":  "ok",
-                                                                   "last_backup":  "2026-12-21",
+                                                                   "status":  "missing",
+                                                                   "last_backup":  "2026-11-23",
                                                                    "db_size_bytes":  331927552
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
@@ -4673,5 +4673,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-21 14:00:03"
+    "started_at":  "2026-12-21 16:00:03"
 }
