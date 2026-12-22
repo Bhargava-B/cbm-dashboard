@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-22 19:26:34",
+    "generated_at":  "2026-12-22 21:26:45",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -348,9 +348,9 @@
                                                                       "db_size_bytes":  691519488
                                                                   },
                                "Vetri Cinemas Maattuthavani Madurai":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-20",
-                                                                           "db_size_bytes":  25267537408
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-22",
+                                                                           "db_size_bytes":  25282321920
                                                                        },
                                "Meenakshi Theatre Thirumangalam":  {
                                                                        "status":  "ok",
@@ -2741,9 +2741,9 @@
                                                                   "db_size_bytes":  2273701888
                                                               },
                                "Ganga Complex Attingal":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-12-21",
-                                                              "db_size_bytes":  2283305472
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-22",
+                                                              "db_size_bytes":  2286254592
                                                           },
                                "Thai Lakshmi Cinema Punalur":  {
                                                                    "status":  "ok",
@@ -4252,8 +4252,8 @@
                                                                    "db_size_bytes":  332255232
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-18",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-22",
                                                                         "db_size_bytes":  null
                                                                     },
                                "Capital Cinemas Vijayawada":  {
@@ -4703,5 +4703,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-22 18:00:03"
+    "started_at":  "2026-12-22 20:00:03"
 }
