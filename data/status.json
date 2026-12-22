@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-22 09:29:19",
+    "generated_at":  "2026-12-22 11:36:32",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -393,9 +393,9 @@
                                                                               "db_size_bytes":  730906624
                                                                           },
                                "Shanthi theatre":  {
-                                                       "status":  "missing",
-                                                       "last_backup":  "2026-12-21",
-                                                       "db_size_bytes":  196419584
+                                                       "status":  "ok",
+                                                       "last_backup":  "2026-12-22",
+                                                       "db_size_bytes":  288886784
                                                    },
                                "PSS Multiplex Tirunelveli":  {
                                                                  "status":  "ok",
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1860685824
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-21",
-                                                                              "db_size_bytes":  528470016
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-22",
+                                                                              "db_size_bytes":  528728064
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -2381,9 +2381,9 @@
                                                                   "db_size_bytes":  454905856
                                                               },
                                "Aashirvad Cineplexx Kottiyam":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-21",
-                                                                    "db_size_bytes":  3396984832
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-22",
+                                                                    "db_size_bytes":  3406753792
                                                                 },
                                "Zeenath Theatre Aluva":  {
                                                              "status":  "ok",
@@ -2863,9 +2863,9 @@
                                                                  "db_size_bytes":  3061432320
                                                              },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-21",
-                                                             "db_size_bytes":  2591014912
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-22",
+                                                             "db_size_bytes":  2591473664
                                                          },
                                "New Janaki Cinema Mathugama":  {
                                                                    "status":  "ok",
@@ -3155,8 +3155,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Sri Krishna Theatre Bommanahalli,Bengaluru":  {
-                                                                                  "status":  "missing",
-                                                                                  "last_backup":  "2026-12-21",
+                                                                                  "status":  "ok",
+                                                                                  "last_backup":  "2026-12-22",
                                                                                   "db_size_bytes":  null
                                                                               },
                                "DRC Cinemas Kushalnagar":  {
@@ -3882,8 +3882,8 @@
                                                                                         "db_size_bytes":  914214912
                                                                                     },
                                "Chandra Guptha and Chanukya Theater":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-15",
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-22",
                                                                            "db_size_bytes":  null
                                                                        },
                                "G3 Lakshmi Narayana Theaters Tadepalligudem":  {
@@ -4117,9 +4117,9 @@
                                                                                            "db_size_bytes":  6299933184
                                                                                        },
                                "Sri Devi Mahal - Amadalavalasa":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-21",
-                                                                      "db_size_bytes":  430260224
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-22",
+                                                                      "db_size_bytes":  428359680
                                                                   },
                                "Srinivasa Theater AC 2K Dolby - Markapur":  {
                                                                                 "status":  "ok",
@@ -4677,9 +4677,9 @@
                                                                        "db_size_bytes":  548196352
                                                                    },
                                "NCS 4K Laser Dolby Atmos - Vizianagaram":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-21",
-                                                                               "db_size_bytes":  3962884096
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-22",
+                                                                               "db_size_bytes":  3931492352
                                                                            },
                                "Vijayalakshmi Theater AC 4K Dolby - Kanuru":  {
                                                                                   "status":  "ok",
@@ -4698,5 +4698,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-22 08:00:02"
+    "started_at":  "2026-12-22 10:00:02"
 }
