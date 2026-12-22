@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-22 11:36:32",
+    "generated_at":  "2026-12-22 13:32:16",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -288,9 +288,9 @@
                                                                  "db_size_bytes":  1038295040
                                                              },
                                "Rohini Jayanthy Cheyyur":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-21",
-                                                               "db_size_bytes":  772128768
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-22",
+                                                               "db_size_bytes":  772194304
                                                            },
                                "Amman Cinemas":  {
                                                      "status":  "ok",
@@ -403,9 +403,9 @@
                                                                  "db_size_bytes":  16561981952
                                                              },
                                "Samundi Theatre Rasipuram":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-21",
-                                                                 "db_size_bytes":  8995000320
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-22",
+                                                                 "db_size_bytes":  9006534656
                                                              },
                                "Rajeswari Cinema Arni":  {
                                                              "status":  "ok",
@@ -653,9 +653,9 @@
                                                              "db_size_bytes":  44993349120
                                                          },
                                "Krishnaveni Cinema T Nagar":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-21",
-                                                                  "db_size_bytes":  6088699904
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-22",
+                                                                  "db_size_bytes":  6084325376
                                                               },
                                "Balaji Theatre 70mm Pondicherry":  {
                                                                        "status":  "ok",
@@ -828,9 +828,9 @@
                                                                        "db_size_bytes":  968941568
                                                                    },
                                "Yazhini Cinemas Sivagangai":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-21",
-                                                                  "db_size_bytes":  436158464
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-22",
+                                                                  "db_size_bytes":  437010432
                                                               },
                                "Aanoor Theatre Erode":  {
                                                             "status":  "ok",
@@ -1018,9 +1018,9 @@
                                                                   "db_size_bytes":  1289887232
                                                               },
                                "Ramakrishna Theatre Watrab":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-21",
-                                                                  "db_size_bytes":  565760000
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-22",
+                                                                  "db_size_bytes":  565690368
                                                               },
                                "Shanmuga Cinemas Puducherry":  {
                                                                    "status":  "ok",
@@ -1073,9 +1073,9 @@
                                                           "db_size_bytes":  490696704
                                                       },
                                "Sree Lakshmibala Moviepark Padi":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-21",
-                                                                       "db_size_bytes":  412151808
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-22",
+                                                                       "db_size_bytes":  412413952
                                                                    },
                                "Ramdass Cinemas Sunguvarchatram":  {
                                                                        "status":  "missing",
@@ -1287,9 +1287,9 @@
                                                                         "db_size_bytes":  10023426560
                                                                     },
                                   "AVD Cinemas - Mahbubnagar":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-21",
-                                                                    "db_size_bytes":  4585930752
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-22",
+                                                                    "db_size_bytes":  4585472000
                                                                 },
                                   "Asian Usha Prasad Multiplex - Nizamabad":  {
                                                                                   "status":  "ok",
@@ -3195,8 +3195,8 @@
                                                              "db_size_bytes":  null
                                                          },
                                "Vainidhi Digital 4K Dolby 7.1 (AC) - Singapura":  {
-                                                                                      "status":  "missing",
-                                                                                      "last_backup":  "2026-12-21",
+                                                                                      "status":  "ok",
+                                                                                      "last_backup":  "2026-12-22",
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Swagath Poornima 4K Dolby Atmos - JC Road":  {
@@ -3597,9 +3597,9 @@
                                                          "db_size_bytes":  null
                                                      },
                                "VS Mahal 4K Dolby Atmos 3D - Namavaram":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-21",
-                                                                              "db_size_bytes":  1462917632
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-22",
+                                                                              "db_size_bytes":  1464293888
                                                                           },
                                "Rajarathna Cinemax - Mandapeta":  {
                                                                       "status":  "ok",
@@ -4698,5 +4698,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-22 10:00:02"
+    "started_at":  "2026-12-22 12:00:03"
 }
