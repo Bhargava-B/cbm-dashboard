@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-22 21:26:45",
+    "generated_at":  "2026-12-22 23:23:32",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1648,6 +1648,11 @@
                                                                        "last_backup":  null,
                                                                        "db_size_bytes":  null
                                                                    },
+                               "GK Cineplex Dolby Atmos: Kondamallepally":  {
+                                                                                "status":  "ok",
+                                                                                "last_backup":  "2026-12-22",
+                                                                                "db_size_bytes":  336904192
+                                                                            },
                                "Sai Ranga - Miyapur":  {
                                                            "status":  "ok",
                                                            "last_backup":  "2026-12-22",
@@ -4182,9 +4187,9 @@
                                                                    "db_size_bytes":  2583285760
                                                                },
                                "Mini Venkateswara Theater: Bethamcherla":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-21",
-                                                                               "db_size_bytes":  106352640
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-22",
+                                                                               "db_size_bytes":  107925504
                                                                            },
                                "SLN Multiplex - Adda Road":  {
                                                                  "status":  "ok",
@@ -4266,6 +4271,11 @@
                                                                              "last_backup":  "2026-12-22",
                                                                              "db_size_bytes":  null
                                                                          },
+                               "KPS Movie: Guntakal":  {
+                                                           "status":  "ok",
+                                                           "last_backup":  "2026-12-22",
+                                                           "db_size_bytes":  null
+                                                       },
                                "Sree Alankar Cinemas - Jaggayyapeta":  {
                                                                            "status":  "ok",
                                                                            "last_backup":  "2026-12-22",
@@ -4703,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-22 20:00:03"
+    "started_at":  "2026-12-22 22:00:03"
 }
