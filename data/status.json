@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-22 17:23:41",
+    "generated_at":  "2026-12-22 19:26:34",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2826,9 +2826,9 @@
                                                                    "db_size_bytes":  2597371904
                                                                },
                                "Thapasya Cine House Attingal":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-21",
-                                                                    "db_size_bytes":  1527050240
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-22",
+                                                                    "db_size_bytes":  1527697408
                                                                 },
                                "Abhinaya Anu Theatre Kottayam":  {
                                                                      "status":  "ok",
@@ -3972,9 +3972,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-21",
-                                                                    "db_size_bytes":  480837632
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-22",
+                                                                    "db_size_bytes":  471277568
                                                                 },
                                "Jamuna Complex - Podalakur":  {
                                                                   "status":  "ok",
@@ -4703,5 +4703,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-22 16:00:02"
+    "started_at":  "2026-12-22 18:00:03"
 }
