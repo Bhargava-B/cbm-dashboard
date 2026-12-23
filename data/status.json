@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-23 09:29:17",
+    "generated_at":  "2026-12-23 11:38:08",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -608,9 +608,9 @@
                                                                                 "db_size_bytes":  1861931008
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-22",
-                                                                              "db_size_bytes":  528728064
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-23",
+                                                                              "db_size_bytes":  529121280
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
                                                                     "status":  "ok",
@@ -1083,9 +1083,9 @@
                                                                        "db_size_bytes":  328794112
                                                                    },
                                "Remy Cinemas Avadi":  {
-                                                          "status":  "missing",
-                                                          "last_backup":  "2026-12-22",
-                                                          "db_size_bytes":  1267326976
+                                                          "status":  "ok",
+                                                          "last_backup":  "2026-12-23",
+                                                          "db_size_bytes":  1267724288
                                                       },
                                "Vetri Cinemas Villapuram":  {
                                                                 "status":  "ok",
@@ -2973,9 +2973,9 @@
                                                            "db_size_bytes":  4000321536
                                                        },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-22",
-                                                             "db_size_bytes":  2591473664
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-23",
+                                                             "db_size_bytes":  2594226176
                                                          },
                                "Neela by Lite cinema Dhankotuwa":  {
                                                                        "status":  "ok",
@@ -3165,8 +3165,8 @@
                                                                 "db_size_bytes":  null
                                                             },
                                "Sri Krishna Theatre Bommanahalli,Bengaluru":  {
-                                                                                  "status":  "missing",
-                                                                                  "last_backup":  "2026-12-22",
+                                                                                  "status":  "ok",
+                                                                                  "last_backup":  "2026-12-23",
                                                                                   "db_size_bytes":  null
                                                                               },
                                "DRC Cinemas Kushalnagar":  {
@@ -3290,8 +3290,8 @@
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Sri Radhakrishna Theatre - RT Nagar":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-22",
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-23",
                                                                            "db_size_bytes":  null
                                                                        },
                                "Meeralam Nawaz Picture Palace - Hospet":  {
@@ -4713,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-23 08:00:02"
+    "started_at":  "2026-12-23 10:00:03"
 }
