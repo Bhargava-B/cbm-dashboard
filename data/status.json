@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-23 17:24:18",
+    "generated_at":  "2026-12-23 20:15:46",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -855,7 +855,7 @@
                                "Sri Rajan Cinemas Chetpet":  {
                                                                  "status":  "ok",
                                                                  "last_backup":  "2026-12-23",
-                                                                 "db_size_bytes":  525713408
+                                                                 "db_size_bytes":  525910016
                                                              },
                                "Kavitha Cinemas K G Chavadi":  {
                                                                    "status":  "ok",
@@ -3862,8 +3862,8 @@
                                                                           "db_size_bytes":  4937867264
                                                                       },
                                "Anusri Sai Krishna Theater":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-22",
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-23",
                                                                   "db_size_bytes":  null
                                                               },
                                "Lakshmi Complex - Tanuku":  {
@@ -4713,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-23 16:00:02"
+    "started_at":  "2026-12-23 18:00:04"
 }
