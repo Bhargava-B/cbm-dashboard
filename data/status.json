@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-23 13:33:59",
+    "generated_at":  "2026-12-23 15:27:21",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3927,9 +3927,9 @@
                                                                              "db_size_bytes":  2775478272
                                                                          },
                                "Sekhar Cinemas - Amalapuram":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-12-22",
-                                                                   "db_size_bytes":  1536020480
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-23",
+                                                                   "db_size_bytes":  1535688704
                                                                },
                                "Sowbhagya Theatre: Jangareddy Gudem":  {
                                                                            "status":  "ok",
@@ -4012,8 +4012,8 @@
                                                                                 "db_size_bytes":  456966144
                                                                             },
                                "Raja Cinemax AC 2K Dolby - Kothavalasa":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-22",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-23",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Sri Lakshmi Narasimha Picture Palace - 104 Area":  {
@@ -4713,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-23 12:00:03"
+    "started_at":  "2026-12-23 14:00:03"
 }
