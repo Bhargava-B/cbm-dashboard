@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-23 15:27:21",
+    "generated_at":  "2026-12-23 17:24:18",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -4187,9 +4187,9 @@
                                                                    "db_size_bytes":  2578108416
                                                                },
                                "Mini Venkateswara Theater: Bethamcherla":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-22",
-                                                                               "db_size_bytes":  107925504
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-23",
+                                                                               "db_size_bytes":  108711936
                                                                            },
                                "SLN Multiplex - Adda Road":  {
                                                                  "status":  "ok",
@@ -4257,8 +4257,8 @@
                                                                    "db_size_bytes":  332124160
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-22",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-23",
                                                                         "db_size_bytes":  null
                                                                     },
                                "Capital Cinemas Vijayawada":  {
@@ -4713,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-23 14:00:03"
+    "started_at":  "2026-12-23 16:00:02"
 }
