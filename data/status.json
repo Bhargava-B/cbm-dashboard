@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-24 16:32:13",
+    "generated_at":  "2026-12-24 20:37:27",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1504,13 +1504,13 @@
                                                                              "db_size_bytes":  359854080
                                                                          },
                                "Sri Venkateswara Talkies - Mancherial":  {
-                                                                             "status":  "missing",
-                                                                             "last_backup":  "2026-12-18",
+                                                                             "status":  "ok",
+                                                                             "last_backup":  "2026-12-24",
                                                                              "db_size_bytes":  null
                                                                          },
                                "Acchi Reddy Theater AC Dolby DTS - Haliya":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-21",
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-24",
                                                                                  "db_size_bytes":  null
                                                                              },
                                "cinemax - Medak":  {
@@ -4187,9 +4187,9 @@
                                                                    "db_size_bytes":  2583285760
                                                                },
                                "Mini Venkateswara Theater: Bethamcherla":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-23",
-                                                                               "db_size_bytes":  108711936
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-24",
+                                                                               "db_size_bytes":  112054272
                                                                            },
                                "SLN Multiplex - Adda Road":  {
                                                                  "status":  "ok",
@@ -4713,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-24 14:00:03"
+    "started_at":  "2026-12-24 18:00:03"
 }
