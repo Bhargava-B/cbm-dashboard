@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-25 16:48:02",
+    "generated_at":  "2026-12-25 20:41:02",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2041,9 +2041,9 @@
                                                                        "db_size_bytes":  1557278720
                                                                    },
                                "New Theatre Trivandrum":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-12-24",
-                                                              "db_size_bytes":  6592495616
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-25",
+                                                              "db_size_bytes":  6580428800
                                                           },
                                "SV Cinemas Kayamkulam":  {
                                                              "status":  "ok",
@@ -3195,8 +3195,8 @@
                                                              "db_size_bytes":  null
                                                          },
                                "Globe Cinemas - Belagavi":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-24",
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-25",
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
@@ -3872,14 +3872,14 @@
                                                                 "db_size_bytes":  1744687104
                                                             },
                                "Suresh Mahal AC 4K Padmakar Films - Vinukonda":  {
-                                                                                     "status":  "missing",
-                                                                                     "last_backup":  "2026-12-24",
+                                                                                     "status":  "ok",
+                                                                                     "last_backup":  "2026-12-25",
                                                                                      "db_size_bytes":  null
                                                                                  },
                                "Tulasi Cinemas - Thullur":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-24",
-                                                                "db_size_bytes":  768851968
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-25",
+                                                                "db_size_bytes":  770424832
                                                             },
                                "Satyanarayana Theaters AC 2K Dolby - Nuzvid":  {
                                                                                    "status":  "ok",
@@ -4672,8 +4672,8 @@
                                                                "db_size_bytes":  null
                                                            },
                                "V Cinemas - Gudur":  {
-                                                         "status":  "missing",
-                                                         "last_backup":  "2026-12-24",
+                                                         "status":  "ok",
+                                                         "last_backup":  "2026-12-25",
                                                          "db_size_bytes":  null
                                                      },
                                "Sri Srinivasa Mahal AC Dolby 7.1 - S Kota":  {
@@ -4713,5 +4713,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-25 14:00:03"
+    "started_at":  "2026-12-25 18:00:03"
 }
