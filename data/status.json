@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-27 12:40:09",
+    "generated_at":  "2026-12-27 16:23:34",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1509,8 +1509,8 @@
                                                                              "db_size_bytes":  null
                                                                          },
                                "Acchi Reddy Theater AC Dolby DTS - Haliya":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-26",
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2026-12-27",
                                                                                  "db_size_bytes":  null
                                                                              },
                                "cinemax - Medak":  {
@@ -1981,9 +1981,9 @@
                                                                      "db_size_bytes":  595795968
                                                                  },
                                "New Ragam Theatre Wadakkancherry":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-26",
-                                                                        "db_size_bytes":  1356722176
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-27",
+                                                                        "db_size_bytes":  1365094400
                                                                     },
                                "Sarita Cinema Kochi":  {
                                                            "status":  "ok",
@@ -2401,9 +2401,9 @@
                                                                     "db_size_bytes":  5408980992
                                                                 },
                                "Veena Varna Theatre Mananthavady":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-26",
-                                                                        "db_size_bytes":  883212288
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-27",
+                                                                        "db_size_bytes":  888651776
                                                                     },
                                "VINAYAKA THEATRE COMPLEX Kanhangad":  {
                                                                           "status":  "missing",
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-27 10:00:03"
+    "started_at":  "2026-12-27 14:00:03"
 }
