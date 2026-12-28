@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-28 12:16:15",
+    "generated_at":  "2026-12-28 16:06:37",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -648,9 +648,9 @@
                                                                    "db_size_bytes":  1571532800
                                                                },
                                "KG Cinemas Coimbatore":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-24",
-                                                             "db_size_bytes":  45082478080
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-28",
+                                                             "db_size_bytes":  45111686656
                                                          },
                                "Krishnaveni Cinema T Nagar":  {
                                                                   "status":  "ok",
@@ -1157,9 +1157,9 @@
                                                                                      "db_size_bytes":  2187550208
                                                                                  },
                                   "Asian M Cube Mall - Attapur":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-27",
-                                                                      "db_size_bytes":  7202590720
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-28",
+                                                                      "db_size_bytes":  7228018688
                                                                   },
                                   "Seetarama Cinemas - Manuguru":  {
                                                                        "status":  "missing",
@@ -3005,8 +3005,8 @@
                                                                                "db_size_bytes":  null
                                                                            },
                                "Nataraj Talkies - Sirsi":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-25",
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-28",
                                                                "db_size_bytes":  null
                                                            },
                                "Cinephile HSR Layout - PNR Felicity Mall Haralur Rd":  {
@@ -3195,8 +3195,8 @@
                                                              "db_size_bytes":  null
                                                          },
                                "Globe Cinemas - Belagavi":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-25",
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-28",
                                                                 "db_size_bytes":  null
                                                             },
                                "Akash Cinemas Laggere":  {
@@ -3305,8 +3305,8 @@
                                                                                     "db_size_bytes":  null
                                                                                 },
                                "Vaibhavi \u0026 Vaishnavi Cinemas - Uttarahalli":  {
-                                                                                       "status":  "missing",
-                                                                                       "last_backup":  "2026-12-27",
+                                                                                       "status":  "ok",
+                                                                                       "last_backup":  "2026-12-28",
                                                                                        "db_size_bytes":  null
                                                                                    },
                                "Suchitra Prabhat Cinemas - Christie 4K RGB Laser":  {
@@ -3415,8 +3415,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Sri Balaji 2K Dolby Atmos-Viveknagar":  {
-                                                                            "status":  "missing",
-                                                                            "last_backup":  "2026-12-27",
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-28",
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-28 10:00:03"
+    "started_at":  "2026-12-28 14:00:03"
 }
