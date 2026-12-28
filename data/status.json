@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-28 16:06:37",
+    "generated_at":  "2026-12-28 20:06:27",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -258,9 +258,9 @@
                                                             "db_size_bytes":  3376586752
                                                         },
                                "Marvel MovieMax":  {
-                                                       "status":  "missing",
-                                                       "last_backup":  "2026-12-27",
-                                                       "db_size_bytes":  5406347264
+                                                       "status":  "ok",
+                                                       "last_backup":  "2026-12-28",
+                                                       "db_size_bytes":  5452279808
                                                    },
                                "Sree Meenambika Cinema Somanur":  {
                                                                       "status":  "ok",
@@ -3592,8 +3592,8 @@
                            },
                     "AP":  {
                                "Cineverse Multiplex: Vizianagaram":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-27",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-28",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Sudha Theater AC UFO 2K Dolby - Proddatur":  {
@@ -3927,9 +3927,9 @@
                                                                              "db_size_bytes":  2817826816
                                                                          },
                                "Sekhar Cinemas - Amalapuram":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  "2026-12-27",
-                                                                   "db_size_bytes":  1542901760
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-28",
+                                                                   "db_size_bytes":  1543815168
                                                                },
                                "Sowbhagya Theatre: Jangareddy Gudem":  {
                                                                            "status":  "missing",
@@ -3937,9 +3937,9 @@
                                                                            "db_size_bytes":  136630272
                                                                        },
                                "Royal Talkies AC Dolby Atmos 3D 4K - Rayavaram":  {
-                                                                                      "status":  "missing",
-                                                                                      "last_backup":  "2026-12-27",
-                                                                                      "db_size_bytes":  1330851840
+                                                                                      "status":  "ok",
+                                                                                      "last_backup":  "2026-12-28",
+                                                                                      "db_size_bytes":  1331757056
                                                                                   },
                                "Harihar Cinemas - Guntur":  {
                                                                 "status":  "ok",
@@ -4047,8 +4047,8 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Balaji Iconia":  {
-                                                     "status":  "missing",
-                                                     "last_backup":  "2026-12-27",
+                                                     "status":  "ok",
+                                                     "last_backup":  "2026-12-28",
                                                      "db_size_bytes":  null
                                                  },
                                "J and J Cinemas AC Dolby Atmos - Pathapatnam":  {
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-28 14:00:03"
+    "started_at":  "2026-12-28 18:00:03"
 }
