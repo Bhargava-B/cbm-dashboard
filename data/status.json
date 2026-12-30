@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-30 11:34:21",
+    "generated_at":  "2026-12-30 13:28:45",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -258,9 +258,9 @@
                                                             "db_size_bytes":  3384991744
                                                         },
                                "Marvel MovieMax":  {
-                                                       "status":  "missing",
-                                                       "last_backup":  "2026-12-29",
-                                                       "db_size_bytes":  5484261376
+                                                       "status":  "ok",
+                                                       "last_backup":  "2026-12-30",
+                                                       "db_size_bytes":  5513822208
                                                    },
                                "Sree Meenambika Cinema Somanur":  {
                                                                       "status":  "ok",
@@ -983,9 +983,9 @@
                                                                "db_size_bytes":  7132213248
                                                            },
                                "Mani Talkies 2K RGB Laser Minjur":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-29",
-                                                                        "db_size_bytes":  5253263360
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-30",
+                                                                        "db_size_bytes":  5256667136
                                                                     },
                                "Karpagam Theatre Coimbatore":  {
                                                                    "status":  "ok",
@@ -3420,8 +3420,8 @@
                                                                             "db_size_bytes":  null
                                                                         },
                                "Laxmi pride cinemas -Hubli":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-29",
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-30",
                                                                   "db_size_bytes":  null
                                                               },
                                "Gurushree Tehatre Mandya":  {
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-30 10:00:03"
+    "started_at":  "2026-12-30 12:00:02"
 }
