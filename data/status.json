@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-30 17:22:28",
+    "generated_at":  "2026-12-30 19:23:52",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3932,9 +3932,9 @@
                                                                    "db_size_bytes":  1547288576
                                                                },
                                "Sowbhagya Theatre: Jangareddy Gudem":  {
-                                                                           "status":  "missing",
-                                                                           "last_backup":  "2026-12-29",
-                                                                           "db_size_bytes":  136957952
+                                                                           "status":  "ok",
+                                                                           "last_backup":  "2026-12-30",
+                                                                           "db_size_bytes":  137482240
                                                                        },
                                "Royal Talkies AC Dolby Atmos 3D 4K - Rayavaram":  {
                                                                                       "status":  "ok",
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-30 16:00:03"
+    "started_at":  "2026-12-30 18:00:03"
 }
