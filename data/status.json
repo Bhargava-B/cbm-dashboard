@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-30 19:23:52",
+    "generated_at":  "2026-12-30 21:24:38",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -3977,9 +3977,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-29",
-                                                                    "db_size_bytes":  481792000
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-30",
+                                                                    "db_size_bytes":  479313920
                                                                 },
                                "Jamuna Complex - Podalakur":  {
                                                                   "status":  "ok",
@@ -4402,9 +4402,9 @@
                                                                      "db_size_bytes":  2247057408
                                                                  },
                                "AVR Saptagiri 2K - Chittivalasa":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-29",
-                                                                       "db_size_bytes":  1053351936
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-30",
+                                                                       "db_size_bytes":  1050918912
                                                                    },
                                "Ramesh Theatre AC 4K Dolby Atmos - Kadapa":  {
                                                                                  "status":  "ok",
@@ -4542,8 +4542,8 @@
                                                                                  "db_size_bytes":  null
                                                                              },
                                "Krishna Picture Palace - Giddalur":  {
-                                                                         "status":  "missing",
-                                                                         "last_backup":  "2026-12-29",
+                                                                         "status":  "ok",
+                                                                         "last_backup":  "2026-12-30",
                                                                          "db_size_bytes":  null
                                                                      },
                                "Santhi Theater AC DTS - Nandikotkur":  {
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-30 18:00:03"
+    "started_at":  "2026-12-30 20:00:03"
 }
