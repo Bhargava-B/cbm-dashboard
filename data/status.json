@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-30 13:28:45",
+    "generated_at":  "2026-12-30 15:23:18",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -763,9 +763,9 @@
                                                                         "db_size_bytes":  4429959168
                                                                     },
                                "Divya Theatre Puducherry":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-28",
-                                                                "db_size_bytes":  420995072
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-30",
+                                                                "db_size_bytes":  427679744
                                                             },
                                "Raja Cinemas Perambalur":  {
                                                                "status":  "ok",
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-30 12:00:02"
+    "started_at":  "2026-12-30 14:00:03"
 }
