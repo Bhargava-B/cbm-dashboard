@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-30 09:26:12",
+    "generated_at":  "2026-12-30 11:34:21",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -328,9 +328,9 @@
                                                                         "db_size_bytes":  743564800
                                                                     },
                                "Rohini Swasthik Tindivanam":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-29",
-                                                                  "db_size_bytes":  1065480192
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-30",
+                                                                  "db_size_bytes":  1068625920
                                                               },
                                "GK Cinemas 2K Dolby Atmos Porur":  {
                                                                        "status":  "ok",
@@ -608,8 +608,8 @@
                                                                                 "db_size_bytes":  1875677184
                                                                             },
                                "Sri Venkateswara Theatre Kalaiyarkovil":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-29",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-30",
                                                                               "db_size_bytes":  531611648
                                                                           },
                                "Radiance Cinemas Rajapalayam":  {
@@ -1157,9 +1157,9 @@
                                                                                      "db_size_bytes":  2176278016
                                                                                  },
                                   "Asian M Cube Mall - Attapur":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-29",
-                                                                      "db_size_bytes":  7236800512
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-30",
+                                                                      "db_size_bytes":  7243223040
                                                                   },
                                   "Seetarama Cinemas - Manuguru":  {
                                                                        "status":  "missing",
@@ -1252,9 +1252,9 @@
                                                                                       "db_size_bytes":  2826158080
                                                                                   },
                                   "Asian Srinivasa - Mahbubnagar":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-29",
-                                                                        "db_size_bytes":  2957242368
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-30",
+                                                                        "db_size_bytes":  2954608640
                                                                     },
                                   "Asian Sridevi Multiplex - Hanumakonda":  {
                                                                                 "status":  "ok",
@@ -2036,9 +2036,9 @@
                                                                "db_size_bytes":  2274205696
                                                            },
                                "Sree Sailom Cine House Kadakkal":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-29",
-                                                                       "db_size_bytes":  1576939520
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2026-12-30",
+                                                                       "db_size_bytes":  1583067136
                                                                    },
                                "New Theatre Trivandrum":  {
                                                               "status":  "ok",
@@ -2973,9 +2973,9 @@
                                                            "db_size_bytes":  4025257984
                                                        },
                                "Amity Lite Maharagama":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-29",
-                                                             "db_size_bytes":  2614542336
+                                                             "status":  "ok",
+                                                             "last_backup":  "2026-12-30",
+                                                             "db_size_bytes":  2617884672
                                                          },
                                "Neela by Lite cinema Dhankotuwa":  {
                                                                        "status":  "ok",
@@ -3005,8 +3005,8 @@
                                                                                "db_size_bytes":  null
                                                                            },
                                "Nataraj Talkies - Sirsi":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-29",
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-30",
                                                                "db_size_bytes":  null
                                                            },
                                "Cinephile HSR Layout - PNR Felicity Mall Haralur Rd":  {
@@ -3255,8 +3255,8 @@
                                                                                          "db_size_bytes":  null
                                                                                      },
                                "Aruna Theatre AC 4K 7.1 Dolby 3D - Srirampuram":  {
-                                                                                      "status":  "missing",
-                                                                                      "last_backup":  "2026-12-29",
+                                                                                      "status":  "ok",
+                                                                                      "last_backup":  "2026-12-30",
                                                                                       "db_size_bytes":  null
                                                                                   },
                                "Prabha Theatre - Mysuru":  {
@@ -4107,9 +4107,9 @@
                                                                                     "db_size_bytes":  null
                                                                                 },
                                "Sri Govinda Mahal - Gollaprolu":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-12-29",
-                                                                      "db_size_bytes":  1384038400
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-30",
+                                                                      "db_size_bytes":  1386938368
                                                                   },
                                "Vijaya Complex - Akividu":  {
                                                                 "status":  "ok",
@@ -4718,5 +4718,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-30 08:00:03"
+    "started_at":  "2026-12-30 10:00:03"
 }
