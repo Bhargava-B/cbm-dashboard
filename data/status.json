@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-31 15:22:06",
+    "generated_at":  "2026-12-31 19:28:02",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -158,9 +158,9 @@
                                                                           "db_size_bytes":  706433024
                                                                       },
                                "Varanashi Multiplex Tirupur":  {
-                                                                   "status":  "missing",
-                                                                   "last_backup":  null,
-                                                                   "db_size_bytes":  null
+                                                                   "status":  "ok",
+                                                                   "last_backup":  "2026-12-31",
+                                                                   "db_size_bytes":  5772644352
                                                                },
                                "Arul Muruga Thiruporur":  {
                                                               "status":  "ok",
@@ -198,9 +198,9 @@
                                                                      "db_size_bytes":  1819078656
                                                                  },
                                "Cauvery Theatre":  {
-                                                       "status":  "missing",
-                                                       "last_backup":  "2026-11-27",
-                                                       "db_size_bytes":  1244381184
+                                                       "status":  "ok",
+                                                       "last_backup":  "2026-12-31",
+                                                       "db_size_bytes":  1293778944
                                                    },
                                "DEVI CINEMAS CHENNAI":  {
                                                             "status":  "ok",
@@ -432,6 +432,11 @@
                                                            "last_backup":  "2026-12-31",
                                                            "db_size_bytes":  748470272
                                                        },
+                               "Kaveri Cinema Coimbatore":  {
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-31",
+                                                                "db_size_bytes":  null
+                                                            },
                                "Deva Bala Sakthi Bala Cinema":  {
                                                                     "status":  "ok",
                                                                     "last_backup":  "2026-12-31",
@@ -463,9 +468,9 @@
                                                                 "db_size_bytes":  2127203840
                                                             },
                                "Sri Balasubramaniar Cinemas Kanchipuram":  {
-                                                                               "status":  "missing",
-                                                                               "last_backup":  "2026-12-29",
-                                                                               "db_size_bytes":  321703936
+                                                                               "status":  "ok",
+                                                                               "last_backup":  "2026-12-31",
+                                                                               "db_size_bytes":  318881792
                                                                            },
                                "Cosmos Cinemas Coimbatore":  {
                                                                  "status":  "ok",
@@ -618,9 +623,9 @@
                                                                     "db_size_bytes":  1056133120
                                                                 },
                                "Diamond Cinema Tirupur":  {
-                                                              "status":  "missing",
-                                                              "last_backup":  "2026-12-30",
-                                                              "db_size_bytes":  2725314560
+                                                              "status":  "ok",
+                                                              "last_backup":  "2026-12-31",
+                                                              "db_size_bytes":  2729050112
                                                           },
                                "The Galaxy Cinemas Karpagam Theatre":  {
                                                                            "status":  "ok",
@@ -642,11 +647,6 @@
                                                                    "last_backup":  "2026-12-31",
                                                                    "db_size_bytes":  2020818944
                                                                },
-                               "Medavakkam Kumaran Cinemas RGB Laser":  {
-                                                                            "status":  "ok",
-                                                                            "last_backup":  "2026-12-31",
-                                                                            "db_size_bytes":  2949447680
-                                                                        },
                                "Thangaregal Cinemas Madurai":  {
                                                                    "status":  "missing",
                                                                    "last_backup":  "2026-12-30",
@@ -787,11 +787,11 @@
                                                                              "last_backup":  "2026-12-31",
                                                                              "db_size_bytes":  2457427968
                                                                          },
-                               "MNK Cinema A":  {
-                                                    "status":  "missing",
-                                                    "last_backup":  null,
-                                                    "db_size_bytes":  null
-                                                },
+                               "Medavakkam Kumaran Cinemas RGB Laser":  {
+                                                                            "status":  "ok",
+                                                                            "last_backup":  "2026-12-31",
+                                                                            "db_size_bytes":  2949447680
+                                                                        },
                                "Sree Raja Sabari Salem":  {
                                                               "status":  "missing",
                                                               "last_backup":  "2026-10-04",
@@ -853,9 +853,9 @@
                                                                    "db_size_bytes":  26747219456
                                                                },
                                "Alankar Theatre Poonamaravathy":  {
-                                                                      "status":  "missing",
-                                                                      "last_backup":  "2026-09-21",
-                                                                      "db_size_bytes":  1038663680
+                                                                      "status":  "ok",
+                                                                      "last_backup":  "2026-12-31",
+                                                                      "db_size_bytes":  1097781248
                                                                   },
                                "Sri Rajan Cinemas Chetpet":  {
                                                                  "status":  "ok",
@@ -1042,11 +1042,11 @@
                                                                 "last_backup":  "2026-12-31",
                                                                 "db_size_bytes":  1237393408
                                                             },
-                               "Kaveri Cinema Coimbatore":  {
-                                                                "status":  "ok",
-                                                                "last_backup":  "2026-12-31",
-                                                                "db_size_bytes":  null
-                                                            },
+                               "MNK Cinema salem":  {
+                                                        "status":  "ok",
+                                                        "last_backup":  "2026-12-31",
+                                                        "db_size_bytes":  42450944
+                                                    },
                                "Thambis theatre Cumbum":  {
                                                               "status":  "ok",
                                                               "last_backup":  "2026-12-31",
@@ -3922,8 +3922,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2026-12-30",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2026-12-31",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-31 14:00:03"
+    "started_at":  "2026-12-31 18:03:26"
 }
