@@ -1,5 +1,5 @@
 ﻿{
-    "generated_at":  "2026-12-31 11:33:11",
+    "generated_at":  "2026-12-31 13:28:49",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -563,9 +563,9 @@
                                                                          "db_size_bytes":  5188538368
                                                                      },
                                "Annamalai Cinemas Madurai":  {
-                                                                 "status":  "missing",
-                                                                 "last_backup":  "2026-12-30",
-                                                                 "db_size_bytes":  2039853056
+                                                                 "status":  "ok",
+                                                                 "last_backup":  "2026-12-31",
+                                                                 "db_size_bytes":  2027077632
                                                              },
                                "Ponnusamy Theatre Chinnamanur":  {
                                                                      "status":  "ok",
@@ -918,9 +918,9 @@
                                                                            "db_size_bytes":  3465818112
                                                                        },
                                "Broadway Cinemas Tirupur":  {
-                                                                "status":  "missing",
-                                                                "last_backup":  "2026-12-30",
-                                                                "db_size_bytes":  5773574656
+                                                                "status":  "ok",
+                                                                "last_backup":  "2026-12-31",
+                                                                "db_size_bytes":  5811388928
                                                             },
                                "AVM Cinemas":  {
                                                    "status":  "ok",
@@ -983,9 +983,9 @@
                                                                             "db_size_bytes":  5213511680
                                                                         },
                                "Aascars Multiplex Salem":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-30",
-                                                               "db_size_bytes":  7132213248
+                                                               "status":  "ok",
+                                                               "last_backup":  "2026-12-31",
+                                                               "db_size_bytes":  7076864000
                                                            },
                                "Mani Talkies 2K RGB Laser Minjur":  {
                                                                         "status":  "ok",
@@ -1023,9 +1023,9 @@
                                                                   "db_size_bytes":  1325211136
                                                               },
                                "Ramakrishna Theatre Watrab":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-30",
-                                                                  "db_size_bytes":  567984128
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2026-12-31",
+                                                                  "db_size_bytes":  569491456
                                                               },
                                "Shanmuga Cinemas Puducherry":  {
                                                                    "status":  "ok",
@@ -1135,8 +1135,8 @@
                                                                     "db_size_bytes":  771149824
                                                                 },
                                "Shiva Multiplex - Jharsuguda":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-30",
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-31",
                                                                     "db_size_bytes":  null
                                                                 }
                            },
@@ -1986,9 +1986,9 @@
                                                                      "db_size_bytes":  595255296
                                                                  },
                                "New Ragam Theatre Wadakkancherry":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-30",
-                                                                        "db_size_bytes":  1355800576
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-31",
+                                                                        "db_size_bytes":  1356783616
                                                                     },
                                "Sarita Cinema Kochi":  {
                                                            "status":  "ok",
@@ -3982,9 +3982,9 @@
                                                                           "db_size_bytes":  null
                                                                       },
                                "Prashanti Theater - Kandukur":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2026-12-30",
-                                                                    "db_size_bytes":  479313920
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2026-12-31",
+                                                                    "db_size_bytes":  483549184
                                                                 },
                                "Jamuna Complex - Podalakur":  {
                                                                   "status":  "ok",
@@ -4057,8 +4057,8 @@
                                                      "db_size_bytes":  null
                                                  },
                                "J and J Cinemas AC Dolby Atmos - Pathapatnam":  {
-                                                                                    "status":  "missing",
-                                                                                    "last_backup":  "2026-12-30",
+                                                                                    "status":  "ok",
+                                                                                    "last_backup":  "2026-12-31",
                                                                                     "db_size_bytes":  null
                                                                                 },
                                "Suryapalace 2K Dolby Atmos - Rajahmundry":  {
@@ -4262,8 +4262,8 @@
                                                                    "db_size_bytes":  350081024
                                                                },
                                "Ram Mohan Theater - Gampalagudem":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2026-12-30",
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2026-12-31",
                                                                         "db_size_bytes":  null
                                                                     },
                                "Capital Cinemas Vijayawada":  {
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2026-12-31 10:00:03"
+    "started_at":  "2026-12-31 12:00:03"
 }
