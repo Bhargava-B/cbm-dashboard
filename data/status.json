@@ -1,5 +1,5 @@
 {
-    "generated_at":  "2027-01-01 20:08:31",
+    "generated_at":  "2027-01-01 23:57:24",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -543,8 +543,8 @@
                                                                "db_size_bytes":  2548420608
                                                            },
                                "Ganapathyram Cinema":  {
-                                                           "status":  "missing",
-                                                           "last_backup":  "2026-12-31",
+                                                           "status":  "ok",
+                                                           "last_backup":  "2027-01-01",
                                                            "db_size_bytes":  null
                                                        },
                                "Sri Bhagavathi 4K Atmos Poonamallee":  {
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2027-01-01 18:00:03"
+    "started_at":  "2027-01-01 22:00:03"
 }
