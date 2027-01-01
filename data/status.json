@@ -1,5 +1,5 @@
 {
-    "generated_at":  "2027-01-01 16:09:59",
+    "generated_at":  "2027-01-01 20:08:31",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1387,9 +1387,9 @@
                                                                  "db_size_bytes":  null
                                                              },
                                   "Asian Sai Krishna - Metpally":  {
-                                                                       "status":  "missing",
-                                                                       "last_backup":  "2026-12-31",
-                                                                       "db_size_bytes":  550490112
+                                                                       "status":  "ok",
+                                                                       "last_backup":  "2027-01-01",
+                                                                       "db_size_bytes":  549765120
                                                                    }
                               },
                     "TG":  {
@@ -2201,9 +2201,9 @@
                                                               "db_size_bytes":  1005572096
                                                           },
                                "Dhanya Remya Kottayam":  {
-                                                             "status":  "missing",
-                                                             "last_backup":  "2026-12-31",
-                                                             "db_size_bytes":  1550934016
+                                                             "status":  "ok",
+                                                             "last_backup":  "2027-01-01",
+                                                             "db_size_bytes":  1569710080
                                                          },
                                "Shafas Grand 4K North Paravur":  {
                                                                      "status":  "ok",
@@ -2661,9 +2661,9 @@
                                                                "db_size_bytes":  2338967552
                                                            },
                                "Santhosh Cinema Kattappana":  {
-                                                                  "status":  "missing",
-                                                                  "last_backup":  "2026-12-31",
-                                                                  "db_size_bytes":  536108544
+                                                                  "status":  "ok",
+                                                                  "last_backup":  "2027-01-01",
+                                                                  "db_size_bytes":  537878016
                                                               },
                                "Swaram Layam Cinema Kattakada":  {
                                                                      "status":  "ok",
@@ -4457,9 +4457,9 @@
                                                            "db_size_bytes":  null
                                                        },
                                "Sri Srinivasa Theater AC DTS - Nallajerla":  {
-                                                                                 "status":  "missing",
-                                                                                 "last_backup":  "2026-12-31",
-                                                                                 "db_size_bytes":  675991552
+                                                                                 "status":  "ok",
+                                                                                 "last_backup":  "2027-01-01",
+                                                                                 "db_size_bytes":  675663872
                                                                              },
                                "Navarang Theatre - Vijayawada":  {
                                                                      "status":  "ok",
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2027-01-01 14:00:03"
+    "started_at":  "2027-01-01 18:00:03"
 }
