@@ -1,5 +1,5 @@
 {
-    "generated_at":  "2027-01-02 21:54:11",
+    "generated_at":  "2027-01-03 00:00:51",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2893,7 +2893,7 @@
                                                                 "db_size_bytes":  635458048
                                                             },
                                "Tarzan Cinema Kegalle":  {
-                                                             "status":  "ok",
+                                                             "status":  "missing",
                                                              "last_backup":  "2027-01-02",
                                                              "db_size_bytes":  339087360
                                                          },
@@ -2938,7 +2938,7 @@
                                                                 "db_size_bytes":  1888010240
                                                             },
                                "Shamrock Cinema Wennapuwa":  {
-                                                                 "status":  "ok",
+                                                                 "status":  "missing",
                                                                  "last_backup":  "2027-01-02",
                                                                  "db_size_bytes":  152104960
                                                              },
@@ -2958,7 +2958,7 @@
                                                                "db_size_bytes":  1629274112
                                                            },
                                "Seran Cinemas Kilinochchi":  {
-                                                                 "status":  "ok",
+                                                                 "status":  "missing",
                                                                  "last_backup":  "2027-01-02",
                                                                  "db_size_bytes":  344309760
                                                              },
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2027-01-02 20:00:03"
+    "started_at":  "2027-01-02 22:00:02"
 }
