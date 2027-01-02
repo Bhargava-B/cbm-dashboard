@@ -1,5 +1,5 @@
 {
-    "generated_at":  "2027-01-02 14:08:23",
+    "generated_at":  "2027-01-02 18:07:31",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -2021,9 +2021,9 @@
                                                                         "db_size_bytes":  3433328640
                                                                     },
                                "Swathy Screens Nooranad":  {
-                                                               "status":  "missing",
-                                                               "last_backup":  "2026-12-15",
-                                                               "db_size_bytes":  3214765568
+                                                               "status":  "ok",
+                                                               "last_backup":  "2027-01-02",
+                                                               "db_size_bytes":  3276183040
                                                            },
                                "Karthika Fun Movies Thalikulam":  {
                                                                       "status":  "ok",
@@ -4307,9 +4307,9 @@
                                                                             "db_size_bytes":  531243008
                                                                         },
                                "Krishnaveni Theatre - Jaggampeta":  {
-                                                                        "status":  "missing",
-                                                                        "last_backup":  "2027-01-01",
-                                                                        "db_size_bytes":  898158592
+                                                                        "status":  "ok",
+                                                                        "last_backup":  "2027-01-02",
+                                                                        "db_size_bytes":  895533056
                                                                     },
                                "Deepak Mahal: Vuyyuru":  {
                                                              "status":  "ok",
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2027-01-02 12:00:02"
+    "started_at":  "2027-01-02 16:00:02"
 }
