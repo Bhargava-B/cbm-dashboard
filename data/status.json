@@ -1,5 +1,5 @@
 {
-    "generated_at":  "2027-01-02 18:07:31",
+    "generated_at":  "2027-01-02 21:54:11",
     "regions":  {
                     "TN":  {
                                "Srinivasa Theatre Thirukoilur":  {
@@ -1639,9 +1639,9 @@
                                                                         "db_size_bytes":  839979008
                                                                     },
                                "Seetarama Cinemas - Manuguru":  {
-                                                                    "status":  "missing",
-                                                                    "last_backup":  "2027-01-01",
-                                                                    "db_size_bytes":  276877312
+                                                                    "status":  "ok",
+                                                                    "last_backup":  "2027-01-02",
+                                                                    "db_size_bytes":  274845696
                                                                 },
                                "Parameswara 70MM - Shadnagar":  {
                                                                     "status":  "ok",
@@ -3922,8 +3922,8 @@
                                                                                         "db_size_bytes":  null
                                                                                     },
                                "Si Rajeswari Kalamandir - Narsannapeta":  {
-                                                                              "status":  "missing",
-                                                                              "last_backup":  "2027-01-01",
+                                                                              "status":  "ok",
+                                                                              "last_backup":  "2027-01-02",
                                                                               "db_size_bytes":  null
                                                                           },
                                "Mohini Cinemas Dolby Atmos - Gajuwaka":  {
@@ -4723,5 +4723,5 @@
                                                                          }
                            }
                 },
-    "started_at":  "2027-01-02 16:00:02"
+    "started_at":  "2027-01-02 20:00:03"
 }
